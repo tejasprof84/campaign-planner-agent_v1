@@ -17,6 +17,7 @@ from datetime import date, timedelta
 from .allocate import allocate, binding_limits
 from .metrics import case_metrics, ad_scope_metrics, latest_report
 from .rules import parse_rules
+from .testterms import parse_terms, evaluate, parse_date
 
 PRIMARY_LABEL = {
     "cost_per_outcome": "cost per qualifying outcome",
@@ -146,9 +147,19 @@ def analyze_comparisons(data, req, case_deliveries, trace):
             m = ad_scope_metrics(data, req, ad_id, dels[0]["scope_id"], dels)
             arm_res.append((arm_id, ad_id, dels, m))
         changed = _changed(rows)
+        full_change = " ".join(r["changed_element"] for r in rows)
+        if re.search(r"verify the treatment|playback window", changed, re.I):
+            wins = []
+            for arm_id, ad_id, dels, m in arm_res:
+                segs = data.segments_by_delivery[dels[0]["delivery_id"]]
+                if segs:
+                    wins.append(f"{arm_id} played {ms_ts(segs[0]['segment_start_ms'])}–{ms_ts(segs[-1]['segment_end_ms'])}")
+                else:
+                    wins.append(f"{arm_id} served {ad_id} ({(data.ads[ad_id]['media_path'] or 'text').rsplit('/', 1)[-1]})")
+            changed = "presentation actually served: " + "; ".join(wins)
         hm = HELD_RE.search(rows[0]["held_fixed"])
         held = _split_list(hm.group(1)) if hm else ["audience", "placement", "spend"]
-        multi = bool(re.search(r"changed the presentation|several|both the|and the (?:image|copy|caption)|flavor and", changed, re.I))
+        multi = bool(re.search(r"changed the presentation|several|both the|and the (?:image|copy|caption)|flavor and|also changed", full_change, re.I))
         parts = []
         meets_arms = []
         for arm_id, ad_id, dels, m in arm_res:
@@ -383,7 +394,7 @@ def plan(data, req):
 
     # ------------------------------------------------ proposed test
     wants_test = bool(re.search(r"propos|follow-up|a/b|test the|test a|recommend a comparison|comparison|what should happen to the test|"
-                                r"how would you test|experiment|isolate|draft creative question|test slot|next creative test", ql))
+                                r"how would you test|experiment|isolate|draft creative question|test slot|next creative test|trial|price the|have a result|\btest\b", ql))
     if zt and not zero_ok:
         wants_test = False
     if wants_test and lead:
@@ -412,6 +423,35 @@ def plan(data, req):
             prop["estimated_cost_usd"] = num(cost)
             prop["available_for_test_usd"] = num(unalloc)
             prop["fits_budget"] = cost <= unalloc + 1e-9
+        terms = None
+        for sc in scopes:
+            if not sc["eligible"]:
+                continue
+            for l in sorted(data.limits_by_scope[sc["scope_id"]], key=lambda l: (l["reported_on"], l["effective_on"])):
+                if l["reported_on"] <= as_of and l["effective_on"] <= as_of and not re.search(r"Provisional|too late", l["reason"]):
+                    t = parse_terms(l["reason"], d(as_of).year)
+                    if t:
+                        terms, terms_src = t, l["limit_id"]
+        if terms:
+            mdl = re.search(r"((?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}|\d{4}-\d{2}-\d{2})", q)
+            deadline = parse_date(mdl.group(1), d(as_of).year) if mdl else None
+            evals = evaluate(terms, unalloc, deadline)
+            feas = [e for e in evals if e["feasible"]]
+            pick = max(feas, key=lambda e: e.get("required_per_arm", 0)) if feas else min(evals, key=lambda e: e["estimated_cost_usd"])
+            prop["estimated_cost_usd"] = num(pick["estimated_cost_usd"])
+            prop["available_for_test_usd"] = num(unalloc)
+            prop["fits_budget"] = pick["fits_budget"]
+            if "fits_deadline" in pick:
+                prop["fits_deadline"] = pick["fits_deadline"]
+                prop["result_deadline"] = deadline.isoformat()
+            for k in ("slot", "required_per_arm", "available_per_arm", "sample_feasible", "start_date", "delivery_days", "review_days", "result_date"):
+                if k in pick:
+                    prop[k] = pick[k]
+            if len(evals) > 1:
+                prop["slot_options"] = evals
+            prop["feasible"] = pick["feasible"]
+            add(terms_src, "Signed experiment quote: " + "; ".join(f"{e['slot']} ${e['estimated_cost_usd']} total" for e in evals)
+                + (f"; start {terms['start']}" if terms.get("start") else "") + f"; {terms['review_days']} review days after delivery.")
         lag = _reporting_lag(data, lead)
         if rules.get("test_review_date"):
             ready = d(as_of) + timedelta(days=1 + lag)
@@ -501,7 +541,10 @@ def _rationale(data, req, rules, allocs, unalloc, funded, elig_rows, rows, pendi
         if "fits_budget" in p:
             s += f"; it needs {money(p['estimated_cost_usd'])} against {money(p['available_for_test_usd'])} left ({'fits' if p['fits_budget'] else 'does not fit'})"
         if "fits_deadline" in p:
-            s += f"; results by {p['earliest_result_date']} ({'in time' if p['fits_deadline'] else 'too late'} for the review date)"
+            rd = p.get("result_date") or p.get("earliest_result_date")
+            s += f"; its result lands {rd} ({'in time' if p['fits_deadline'] else 'too late'} for the {p.get('result_deadline', 'review')} deadline)"
+        if p.get("feasible") is False:
+            s += "; it is not feasible as quoted, so hold it until the budget, roster or timeline changes"
         parts.append(s + ".")
     if unalloc > 0:
         parts.append(f"{money(unalloc)} stays unallocated because remaining eligible room is capped or unsupported by settled evidence.")

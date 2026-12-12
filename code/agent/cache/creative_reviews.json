@@ -1,0 +1,242 @@
+{
+ "case_71": {
+  "approved_ad": "ad_200",
+  "findings": {
+   "ad_200": "00:00.4–00:04.4 played: forward-facing outdoor run with the caption 'Signed up for a 5K with my runner sister... accidentally joined training camp'",
+   "ad_201": "00:31.7–00:35.8 played: side-on fit shots of the blue open-ear clip (00:34.1–00:34.8), no training caption"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_192": {
+  "approved_ad": "ad_201",
+  "findings": {
+   "ad_201": "00:31.7–00:35.8 played: side-on view of the blue open-ear clip while the wearer runs (00:34.1–00:34.8)",
+   "ad_200": "00:00.4–00:04.4 played: forward-facing selfie run with training caption; clip position not shown side-on"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_78": {
+  "approved_ad": "ad_219",
+  "findings": {
+   "ad_219": "still: white upper with navy swoosh and navy sole accents (white SKU)",
+   "ad_218": "still: all-black shoe"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_588": {
+  "approved_ad": "ad_218",
+  "findings": {
+   "ad_218": "still: all-black Air Monarch IV",
+   "ad_219": "still: white upper with navy accents (white SKU)"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_86": {
+  "approved_ad": "ad_208",
+  "findings": {
+   "ad_208": "00:00.0–00:03.1 played: train rider holding the bar at 00:00.3–00:00.8, bite at 00:01.3",
+   "ad_209": "00:00.0–00:03.1 played: isolated hand-held pack shots against a blurred train (00:00.3–00:02.3)"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_397": {
+  "approved_ad": "ad_209",
+  "findings": {
+   "ad_209": "00:00.3–00:01.3: legible 'Salted Caramel Creme' wrapper in the opening second",
+   "ad_208": "00:00.3–00:00.8: rider lifestyle shot; wrapper flavor not legible"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_93": {
+  "approved_ad": "ad_214",
+  "findings": {
+   "ad_214": "still: dark/black device hero, front and back",
+   "ad_215": "still: light silver device front-and-back render"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_454": {
+  "approved_ad": "ad_215",
+  "findings": {
+   "ad_215": "still: light silver device hero",
+   "ad_214": "still: dark device hero"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_126": {
+  "approved_ad": "ad_199",
+  "findings": {
+   "ad_199": "00:00.0–00:05.2 played: 'Still sorting shifts in the group chat?' with the crew chat at 00:00.4 before the prompt",
+   "ad_198": "00:06.3–00:11.5 played: finished shift schedule only; the group-chat problem never appears"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_228": {
+  "approved_ad": "ad_198",
+  "findings": {
+   "ad_198": "00:06.3–00:11.5 played: populated weekly shift schedule ('This week', Thu 12–Sun 15)",
+   "ad_199": "00:00.0–00:05.2 played: group chat and prompt typing only"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_127": {
+  "approved_ad": "ad_196",
+  "findings": {
+   "ad_196": "00:01.7–00:05.4 played: unpriced 'Same phones. New plan.' card (00:02.0–00:03.9)",
+   "ad_197": "00:07.2–00:11.6 played: priced '$25/mo per line for 4 lines' card"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_612": {
+  "approved_ad": "ad_197",
+  "findings": {
+   "ad_197": "00:08.3–00:11.2: '$25 mo per line' and 'for 4 lines' both legible",
+   "ad_196": "00:01.7–00:05.4: 'Same phones. New plan.' with no price"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_216": {
+  "approved_ad": "ad_195",
+  "findings": {
+   "ad_195": "00:00.4: 'SAMSUNG presents' cast-led opening, then 'switchers' title at 00:01.3",
+   "ad_194": "00:07.8–00:12.0 played: device demo; no 'Samsung presents' intro"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_456": {
+  "approved_ad": "ad_194",
+  "findings": {
+   "ad_194": "00:09.6–00:10.9: Fold8 screen labelled 'Quick Share'",
+   "ad_195": "00:00.0–00:05.2 played: cast on sofa; no Quick Share screen"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_246": {
+  "approved_ad": "ad_206",
+  "findings": {
+   "ad_206": "00:00.0–00:02.9 played: green-sweater presenter in discussion, no laptop in frame",
+   "ad_207": "00:00.0–00:03.0 played: presenter at an open laptop"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_379": {
+  "approved_ad": "ad_207",
+  "findings": {
+   "ad_207": "00:00.2–00:02.8: presenter visibly at an open laptop",
+   "ad_206": "00:00.0–00:02.9: discussion-only framing, laptop out of frame"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_249": {
+  "approved_ad": "ad_192",
+  "findings": {
+   "ad_192": "00:00.0–00:03.9 played (fits 4s slot); 'Order ahead in the app' at 00:02.9–00:03.6",
+   "ad_193": "00:00.0–00:10.0 played: exceeds the 4-second slot"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_394": {
+  "approved_ad": "ad_193",
+  "findings": {
+   "ad_193": "00:05.8: pickup-time selector ('3–6 mins or schedule', 11:10–11:15) visible in the full-length play",
+   "ad_192": "00:00.0–00:03.9 played: ends before the pickup-time selector"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_268": {
+  "approved_ad": "ad_202",
+  "findings": {
+   "ad_202": "00:03.6–00:05.9: 'New automation' setup dialog with Trigger / Time of day / Day of week fields",
+   "ad_203": "00:08.7–00:11.6 played: generated notes only"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_627": {
+  "approved_ad": "ad_203",
+  "findings": {
+   "ad_203": "00:10.4–00:11.4: 'Release notes draft' with its Highlights section",
+   "ad_202": "00:02.7–00:06.2 played: setup modal only"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_376": {
+  "approved_ad": "ad_205",
+  "findings": {
+   "ad_205": "00:21.4–00:25.4: readable example checkout with payment-method list (Card, AU BECS, WeChat, Alipay)",
+   "ad_204": "00:20.7–00:24.5 played: purple 'Start selling in minutes with payment links' title card only"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_536": {
+  "approved_ad": "ad_204",
+  "findings": {
+   "ad_204": "00:21.0–00:24.2: readable purple Payment Links title card",
+   "ad_205": "00:21.0–00:25.8 played: checkout capture"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_391": {
+  "approved_ad": "ad_221",
+  "findings": {
+   "ad_221": "00:05.4–00:10.0: shared family meal table on screen",
+   "ad_220": "00:05.4–00:10.0: solo kitchen-counter sequence"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_435": {
+  "approved_ad": "ad_220",
+  "findings": {
+   "ad_220": "00:05.4–00:10.0: solo kitchen-counter sequence",
+   "ad_221": "00:05.4–00:10.0: family table version"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_241": {
+  "approved_ad": "ad_211",
+  "findings": {
+   "ad_211": "still: cover reads 'API Platform Engineering' (general edition)",
+   "ad_210": "still: cover reads 'Platform Engineering for Financial Services'"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_579": {
+  "approved_ad": "ad_210",
+  "findings": {
+   "ad_210": "still: 'Platform Engineering for Financial Services' cover visible",
+   "ad_211": "still: general-edition cover"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_305": {
+  "approved_ad": "ad_213",
+  "findings": {
+   "ad_213": "still: written headline 'Anchoring furniture keeps homes safer'; copy 'Check your dresser model...'",
+   "ad_212": "still: tilted-dresser demonstration image"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_409": {
+  "approved_ad": "ad_212",
+  "findings": {
+   "ad_212": "still: tilted dresser with open drawers",
+   "ad_213": "still: headline-only safety image, upright dresser"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_388": {
+  "approved_ad": "ad_216",
+  "findings": {
+   "ad_216": "copy: English body ('New to Flipkart? Check the first-order offer...')",
+   "ad_217": "copy: Telugu body"
+  },
+  "method": "vision review of played window / still (cached)"
+ },
+ "case_455": {
+  "approved_ad": "ad_217",
+  "findings": {
+   "ad_217": "copy: Telugu body explaining the first-order offer",
+   "ad_216": "copy: English body; same image and English button"
+  },
+  "method": "vision review of played window / still (cached)"
+ }
+}

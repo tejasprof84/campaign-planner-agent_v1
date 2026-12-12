@@ -189,6 +189,38 @@ def evaluate_case(w, req, row):
     return verdict, ev, rs, de
 
 
+HARD = {"unknown_line", "ineligible_scope", "secondary_limit_fail", "not_fundable", "binding_cap", "scope_cap", "shared_cap",
+        "single_complete_block", "over_budget", "whole_dollars", "objective_suboptimal"}
+
+
+def model_section(rows):
+    p = os.path.join(ROOT, "code", "runs", "run_summary.json")
+    if not os.path.exists(p):
+        return []
+    S = json.load(open(p, encoding="utf-8"))
+    if S.get("requests") != len(rows):
+        return [f"- (run_summary.json covers {S.get('requests')} requests, not this file; model section skipped)", ""]
+    model_n = S["model_cases"]
+    by_rule, cases_hard, cases_any = defaultdict(int), 0, 0
+    for cid, rs in S.get("repairs", {}).items():
+        rules = {r["rule"] for r in rs}
+        for r in rules:
+            by_rule[r] += 1
+        cases_any += bool(rules)
+        cases_hard += bool(rules & HARD)
+    fb = S["fallback_cases"]
+    L = ["## Model planner vs deterministic verifier", "",
+         f"- Plans written by the model (Gemini): {model_n} of {S['requests']}; deterministic fallback: {len(fb)}"
+         + (f" ({', '.join(fb[:20])}{' ...' if len(fb) > 20 else ''})" if fb else ""),
+         f"- Model plans whose booking needed at least one hard-constraint repair: {cases_hard} of {model_n} "
+         f"({100.0 * cases_hard / max(model_n, 1):.1f}%); booking accepted unchanged: {model_n - cases_hard}",
+         f"- Model plans with any repair (including evidence or creative completion): {cases_any} ({100.0 * cases_any / max(model_n, 1):.1f}%)", "",
+         "| repair rule | cases where it fired | share of model plans |", "|---|---|---|"]
+    for r, n in sorted(by_rule.items(), key=lambda kv: -kv[1]):
+        L.append(f"| {r}{' (hard)' if r in HARD else ''} | {n} | {100.0 * n / max(model_n, 1):.1f}% |")
+    return L + [""]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--requests", default=os.path.join(DS, "marketing_requests.csv"))
@@ -207,6 +239,13 @@ def main():
     for row in rows:
         req = reqs[row["case_id"]]
         v, ev, rs, de = evaluate_case(w, req, row)
+        # model-written prose must agree with the verified booking (soft checks -> REVIEW)
+        funded = [x["ad_variant_id"] for x in json.loads(row["allocations_json"])]
+        miss = [f for f in dict.fromkeys(funded) if f not in row["rationale"]]
+        if miss:
+            rs = rs + [f"rationale does not name funded {', '.join(miss)}"]
+        if v == "PASS" and len(rs) > 0:
+            v = "REVIEW"
         steps = []
         tp = os.path.join(a.traces, row["case_id"] + ".json")
         if os.path.exists(tp):
@@ -218,6 +257,7 @@ def main():
          "The evaluator re-derives every number from the sqlite files with its own SQL (it does not import the agent's metric or allocation code).", "",
          f"- Rows: {len(rows)}; header matches contract: {header_ok}; case IDs match requests: {ids_ok}",
          f"- Verdicts: " + ", ".join(f"{k} {v}" for k, v in sorted(counts.items())), "",
+         ] + model_section(rows) + [
          "Verdict meaning: **PASS** all evidence, reasoning and decision checks hold; **REVIEW** a soft check flagged something a human should read (usually a rule-based exclusion the evaluator cannot see); **FAIL** a hard constraint (budget, cap, eligibility, secondary limit) is broken.", "",
          "| case_id | verdict | objective | allocations | unallocated | evidence | reasoning | decision | agent steps |", "|---|---|---|---|---|---|---|---|---|"]
     for cid, req, v, ev, rs, de, steps, row in res:

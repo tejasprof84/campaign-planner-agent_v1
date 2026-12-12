@@ -559,5 +559,8 @@ def _rationale(data, req, rules, allocs, unalloc, funded, elig_rows, rows, pendi
         parts.append(s + ".")
     if unalloc > 0:
         parts.append(f"{money(unalloc)} stays unallocated because remaining eligible room is capped or unsupported by settled evidence.")
-    parts.append(f"Every funded line keeps {req['secondary_metric']} {lim}.")
+    if allocs:
+        parts.append(f"Every funded line keeps {req['secondary_metric']} {lim}.")
+    else:
+        parts.append(f"Nothing is funded today: no eligible line clears every requirement, so the full {money(float(req['budget_usd']))} is held back.")
     return " ".join(parts)

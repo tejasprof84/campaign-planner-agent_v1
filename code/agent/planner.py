@@ -461,6 +461,15 @@ def plan(data, req):
         comparisons.append(prop)
         tr.log("propose_test", {"base": base}, {k: v for k, v in prop.items() if k != "decision_rule"})
 
+    # ------------------------------------------------ breakdown that matters
+    notes = []
+    for e in [x for x in scopes if x["eligible"]]:
+        for i in [x for x in scopes if not x["eligible"] and (x["region"] or x["country"]) == (e["region"] or e["country"])]:
+            diff = [f"{k} {i[k]} vs {e[k]}" for k in ("device", "os", "platform", "channel", "language", "age_band", "audience") if i[k] != e[k]]
+            if diff:
+                notes.append(f"in {e['region'] or e['country']} only {e['scope_id']} is eligible; {i['scope_id']} differs by " + ", ".join(diff[:2]))
+    if notes:
+        rules["breakdown_note"] = "; ".join(notes[:2])
     # ------------------------------------------------ rationale
     rationale = _rationale(data, req, rules, allocs, unalloc, funded, elig_rows, rows, pending_tests, comparisons, bench_note, zero_ok)
     tr.log("write", {}, {"rationale_chars": len(rationale)})
@@ -528,6 +537,8 @@ def _rationale(data, req, rules, allocs, unalloc, funded, elig_rows, rows, pendi
         parts.append("The stated contribution terms take effect after the cutoff, so they are not applied.")
     if bench_note:
         parts.append(f"The reference extract is {bench_note}.")
+    if rules.get("breakdown_note"):
+        parts.append("Breakdown that matters: " + rules["breakdown_note"] + ", so the market name alone is not enough to book.")
     if zero_ok is not None:
         parts.append("The follow-up creative test is recommended because the settled cohort has zero qualifying outcomes." if zero_ok
                      else "No follow-up creative test: the current cohort's settled count is not zero.")

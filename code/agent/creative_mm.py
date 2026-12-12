@@ -57,7 +57,8 @@ def review_case(data, req, rev):
         if f and os.path.exists(f):
             ext = os.path.splitext(f)[1].lower()
             parts.append(inline_part(f, MIME.get(ext, "application/octet-stream")))
-    out, meta = generate_json(parts, SCHEMA, kind="creative_multimodal", case_id=req["case_id"], thinking_budget=2048, temperature=0.1)
+    out, meta = generate_json(parts, SCHEMA, kind="creative_multimodal", case_id=req["case_id"], thinking_budget=2048, temperature=0.1,
+                            models=["gemini-3.5-flash", "gemini-3.6-flash", "gemini-3-flash-preview", "gemini-3.5-flash-lite"])
     out["_meta"] = meta
     with _lock, open(path, "w", encoding="utf-8", newline="\n") as fh:
         json.dump(out, fh, ensure_ascii=False, indent=1)

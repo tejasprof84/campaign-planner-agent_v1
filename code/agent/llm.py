@@ -8,10 +8,10 @@ import base64, json, os, random, threading, time
 import requests
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-MODEL = os.environ.get("MODEL") or os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"
-FALLBACK_MODELS = [m for m in (os.environ.get("GEMINI_FALLBACK_MODELS") or "gemini-2.5-flash-lite").split(",") if m]
+MODEL = os.environ.get("MODEL") or os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite"
+FALLBACK_MODELS = [m for m in (os.environ.get("GEMINI_FALLBACK_MODELS") or "gemini-3.1-flash-lite,gemma-4-31b-it,gemma-4-26b-a4b-it").split(",") if m]
 # USD per 1M tokens (paid-tier list price; free tier costs $0). Used only for the estimate in usage_report.md.
-PRICES = {"gemini-2.5-flash": (0.30, 2.50), "gemini-2.5-flash-lite": (0.10, 0.40), "gemini-2.5-pro": (1.25, 10.0)}
+PRICES = {"gemini-3.8-flash": (0.30, 2.50), "gemini-3.5-flash": (0.30, 2.50), "gemini-3.6-flash": (0.30, 2.50), "gemini-3-flash-preview": (0.30, 2.50), "gemini-3.5-flash-lite": (0.10, 0.40), "gemini-3.1-flash-lite": (0.10, 0.40), "gemma-4-31b-it": (0.0, 0.0), "gemma-4-26b-a4b-it": (0.0, 0.0)}  # assumed: same list price as the 2.5 Flash / Flash-Lite tiers
 
 
 def api_key():
@@ -63,7 +63,7 @@ def _post(model, body, timeout=180):
                          data=json.dumps(body), timeout=timeout)
 
 
-def generate_json(parts, schema, *, system=None, kind="plan", case_id=None, max_attempts=5, thinking_budget=1024, temperature=0.4):
+def generate_json(parts, schema, *, system=None, kind="plan", case_id=None, max_attempts=5, thinking_budget=1024, temperature=0.4, models=None):
     """Call Gemini and return (parsed_json, meta). Falls through FALLBACK_MODELS when a model's daily quota is gone."""
     if not api_key():
         raise RuntimeError("GEMINI_API_KEY is not set")
@@ -73,12 +73,13 @@ def generate_json(parts, schema, *, system=None, kind="plan", case_id=None, max_
     if system:
         body["systemInstruction"] = {"parts": [{"text": system}]}
     last = None
-    for model in [MODEL] + [m for m in FALLBACK_MODELS if m != MODEL]:
+    chain = models or ([MODEL] + [m for m in FALLBACK_MODELS if m != MODEL])
+    for model in chain:
         if model in _dead_models:
             continue
         b = dict(body)
-        if "lite" in model:   # flash-lite: thinking off by default; keep config valid
-            b["generationConfig"] = dict(body["generationConfig"], thinkingConfig={"thinkingBudget": 0})
+        if model.startswith("gemma"):  # Gemma: no thinking budget parameter
+            b["generationConfig"] = {k: v for k, v in body["generationConfig"].items() if k != "thinkingConfig"}
         retries = 0
         for attempt in range(max_attempts):
             t0 = time.time()
@@ -99,7 +100,7 @@ def generate_json(parts, schema, *, system=None, kind="plan", case_id=None, max_
                     last = f"parse: {type(e).__name__}: {str(js.get('candidates', [{}])[0].get('finishReason'))}"
                     retries += 1
                     continue
-                meta = {"model": model, "kind": kind, "case_id": case_id,
+                meta = {"model": model, "model_version": js.get("modelVersion"), "kind": kind, "case_id": case_id,
                         "input_tokens": um.get("promptTokenCount", 0),
                         "output_tokens": um.get("candidatesTokenCount", 0) + um.get("thoughtsTokenCount", 0),
                         "thinking_tokens": um.get("thoughtsTokenCount", 0),
@@ -124,7 +125,7 @@ def generate_json(parts, schema, *, system=None, kind="plan", case_id=None, max_
                 time.sleep(min(wait, 90))
                 continue
             break                          # 4xx other than 429: not retryable
-    if all(m in _dead_models for m in [MODEL] + FALLBACK_MODELS):
+    if all(m in _dead_models for m in chain):
         raise QuotaExhausted(last)
     raise RuntimeError(last or "model call failed")
 
@@ -135,5 +136,5 @@ def inline_part(path, mime):
 
 
 def cost_usd(model, inp, out):
-    pi, po = PRICES.get(model, PRICES["gemini-2.5-flash"])
+    pi, po = PRICES.get(model, PRICES["gemini-3.8-flash"])
     return inp / 1e6 * pi + out / 1e6 * po

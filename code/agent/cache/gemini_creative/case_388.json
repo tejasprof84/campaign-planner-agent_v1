@@ -1,0 +1,31 @@
+{
+ "requirement": "Review creative arms for the Hyderabad account first-order campaign targeting app installs/first orders and ensure language localization matches the target regional placement criteria appropriately.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_216",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A man wearing a black Nike polo shirt (still image). English ad copy: 'New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.'",
+   "reason": "The ad copy is in English rather than the localized Telugu language required for the regional Hyderabad placement handoff."
+  },
+  {
+   "ad_variant_id": "ad_217",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A man wearing a black Nike polo shirt (still image). Telugu ad copy: 'ఫ్లిప్‌కార్ట్‌లో కొత్తవారా? యాప్‌లో మొదటి ఆర్డర్ ఆఫర్ చూసి, మీ పిన్‌కోడ్‌కు డెలివరీ అయ్యే స్టైల్స్‌ను ఎంచుకోండి.'",
+   "reason": "The ad copy uses localized Telugu text targeting the Hyderabad audience for the first-order campaign offer while maintaining the visual asset and CTA."
+  }
+ ],
+ "approved_ad_variant_id": "ad_217",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_388",
+  "input_tokens": 2554,
+  "output_tokens": 328,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.23
+ }
+}

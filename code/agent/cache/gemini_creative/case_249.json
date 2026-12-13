@@ -1,0 +1,31 @@
+{
+ "requirement": "Show ordering in the app and selecting a pickup time, ending with a clear CTA to download the app and join.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_192",
+   "meets_requirement": false,
+   "timestamp": "00:00.0-00:03.9",
+   "what_is_visible": "The ad cuts off before showing the pickup time selection feature and the final 'Download the app and join' call to action.",
+   "reason": "In the played window (00:00.0 to 00:03.9), the video cuts off early and fails to display the pickup time feature UI and the final endcard CTA."
+  },
+  {
+   "ad_variant_id": "ad_193",
+   "meets_requirement": true,
+   "timestamp": "00:04.0-00:09.0",
+   "what_is_visible": "Shows 'Order ahead in the app', 'Pick the time that works for you' with the pickup time interface, and concludes with 'Download the app and join'.",
+   "reason": "Meets all requirements within its full played window (00:00.0 to 00:10.0)."
+  }
+ ],
+ "approved_ad_variant_id": "ad_193",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_249",
+  "input_tokens": 2154,
+  "output_tokens": 326,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 2.87
+ }
+}

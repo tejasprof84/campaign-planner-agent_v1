@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(HERE))
 from agent.llm import cost_usd, PRICES
 
 S = json.load(open(os.path.join(HERE, "..", "runs", "run_summary.json"), encoding="utf-8"))
-calls = [dict(c, kind="plan") for c in S["calls"]] + [dict(c, kind="creative_multimodal") for c in S["multimodal_calls"]]
+calls = [dict(c, kind=c.get("kind", "plan")) for c in S["calls"]] + [dict(c, kind="creative_multimodal") for c in S["multimodal_calls"]]
 agg = defaultdict(lambda: {"calls": 0, "in": 0, "out": 0, "think": 0, "retries": 0, "lat": 0.0})
 for c in calls:
     a = agg[(c["model"], c["kind"])]

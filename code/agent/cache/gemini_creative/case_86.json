@@ -1,0 +1,31 @@
+{
+ "requirement": "Featured Hershey's Creme Bar creative featuring Hershey's Creme Bar products prominently shown in the creative.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_208",
+   "meets_requirement": true,
+   "timestamp": "00:00.0-00:03.1",
+   "what_is_visible": "A woman holding and taking a bite of a Hershey's Creme Bar on a subway train (00:00.0-00:03.1).",
+   "reason": "The creative clearly showcases Hershey's Creme Bar product being enjoyed, meeting the requirement."
+  },
+  {
+   "ad_variant_id": "ad_209",
+   "meets_requirement": true,
+   "timestamp": "00:00.0-00:02.0",
+   "what_is_visible": "Close-up shots of hands holding Hershey's Salted Caramel Creme and Affogato Creme bars.",
+   "reason": "The Hershey's Creme Bar product packaging is prominently displayed, meeting the placement requirement."
+  }
+ ],
+ "approved_ad_variant_id": "ad_208",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_86",
+  "input_tokens": 2192,
+  "output_tokens": 285,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.18
+ }
+}

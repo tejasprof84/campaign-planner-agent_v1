@@ -1,0 +1,31 @@
+{
+ "requirement": "The placement requires an approved Amazon Grocery first-basket ad creative that features high-converting family-focused storytelling or relatable everyday grocery savings messaging.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_220",
+   "meets_requirement": false,
+   "timestamp": "00:05.4-00:10.0",
+   "what_is_visible": "A husband drinking a green juice health-kick smoothie while the wife calls it disgusting.",
+   "reason": "The creative focuses on a husband's health kick niche humor rather than general family grocery shopping or basket building."
+  },
+  {
+   "ad_variant_id": "ad_221",
+   "meets_requirement": true,
+   "timestamp": "00:05.4-00:10.0",
+   "what_is_visible": "A mom serving food to her kids and their friends around a table full of fresh fruit and snacks.",
+   "reason": "Directly showcases feeding kids and family grocery savings, aligning perfectly with the first-basket grocery creative goal."
+  }
+ ],
+ "approved_ad_variant_id": "ad_221",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_391",
+  "input_tokens": 2977,
+  "output_tokens": 282,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.55
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requirement": "The creative must feature the starter exercise promo copy ('Open the assigned starter repository, run the tests, then submit your first review.') with an approved CTA in a clear rollout-ready placement.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_206",
+   "meets_requirement": true,
+   "timestamp": "00:01.0-00:02.9",
+   "what_is_visible": "Speaker explaining agent task workflows at a laptop with the Cursor logo ending card, paired with the 'Open the starter exercise' CTA.",
+   "reason": "The creative segment played within 00:00.0-00:02.9 and matched the expected promo content and action-oriented starter exercise CTA."
+  },
+  {
+   "ad_variant_id": "ad_207",
+   "meets_requirement": false,
+   "timestamp": "00:01.0-00:03.0",
+   "what_is_visible": "Speaker presenting agent demos at laptop with generic 'Sign Up' CTA.",
+   "reason": "The CTA 'Sign Up' does not match the starter exercise promo requirement."
+  }
+ ],
+ "approved_ad_variant_id": "ad_206",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_246",
+  "input_tokens": 5196,
+  "output_tokens": 302,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.53
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requirement": "Display the Nike Air Monarch IV featuring clear visual product representation and accurate ad copy ('See available sizes for the Nike Air Monarch IV before ordering.') with the 'Shop Now' CTA.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_218",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A black Nike Air Monarch IV sneaker displayed against a white background, accompanied by ad copy 'See available sizes for the Nike Air Monarch IV before ordering.' and CTA 'Shop Now'.",
+   "reason": "The creative correctly displays the Nike Air Monarch IV in the black colorway alongside the required ad copy and CTA."
+  },
+  {
+   "ad_variant_id": "ad_219",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A white and navy Nike Air Monarch IV sneaker displayed against a white background, accompanied by ad copy 'See available sizes for the Nike Air Monarch IV before ordering.' and CTA 'Shop Now'.",
+   "reason": "The creative correctly displays the Nike Air Monarch IV in the white/navy colorway alongside the required ad copy and CTA."
+  }
+ ],
+ "approved_ad_variant_id": "ad_219",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_78",
+  "input_tokens": 2476,
+  "output_tokens": 869,
+  "thinking_tokens": 565,
+  "retries": 0,
+  "latency_s": 6.93
+ }
+}

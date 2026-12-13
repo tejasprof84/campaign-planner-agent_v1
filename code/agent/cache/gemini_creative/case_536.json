@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad must show a Stripe Payment Link being used to complete a checkout in test mode.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_204",
+   "meets_requirement": false,
+   "timestamp": "00:21.0-00:24.2",
+   "what_is_visible": "The Stripe logo and the text 'Get started today'.",
+   "reason": "The played window does not show a Stripe Payment Link being used to complete a checkout in test mode."
+  },
+  {
+   "ad_variant_id": "ad_205",
+   "meets_requirement": true,
+   "timestamp": "00:21.0-00:25.8",
+   "what_is_visible": "A Stripe Payment Link being used to complete a checkout in test mode.",
+   "reason": "The played window shows a Stripe Payment Link being used to complete a checkout in test mode."
+  }
+ ],
+ "approved_ad_variant_id": "ad_205",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_536",
+  "input_tokens": 6897,
+  "output_tokens": 256,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 7.06
+ }
+}

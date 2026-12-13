@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad creative played window must display the AT&T four-line unlimited offer ('$25/mo per line for 4 lines') along with the associated phone visuals/copy.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_196",
+   "meets_requirement": false,
+   "timestamp": "00:01.7-00:05.4",
+   "what_is_visible": "Text overlay 'Same phones. New plan.' and hand holding four colored phones moving across screen, but does not display the '$25 mo per line for 4 lines' offer card.",
+   "reason": "During the played window (00:01.7 to 00:05.4), only the intro text ('Same phones. New plan.') and multi-colored phones being held are shown; the end card containing the required AT&T four-line pricing offer ($25/mo per line for 4 lines) appears after 00:07.0 outside this window."
+  },
+  {
+   "ad_variant_id": "ad_197",
+   "meets_requirement": true,
+   "timestamp": "00:07.2-00:11.6",
+   "what_is_visible": "AT&T logo, text 'Learn how to get AT&T unlimited starting at $25 mo per line for 4 lines', legal disclaimers, and four hands holding phones together at the bottom.",
+   "reason": "The played window clearly shows the final end card featuring AT&T unlimited starting at $25/mo per line for 4 lines along with four phones."
+  }
+ ],
+ "approved_ad_variant_id": "ad_197",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_127",
+  "input_tokens": 2485,
+  "output_tokens": 408,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 5.81
+ }
+}

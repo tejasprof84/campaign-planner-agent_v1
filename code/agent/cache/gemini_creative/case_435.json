@@ -1,0 +1,31 @@
+{
+ "requirement": "Ad creative must depict/mention building or delivering your first Amazon Grocery basket.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_220",
+   "meets_requirement": false,
+   "timestamp": "00:05.4-00:10.0",
+   "what_is_visible": "A husband drinking a green smoothie in the kitchen with dialogue about his health kick, followed by an end card with an Amazon Grocery paper bag.",
+   "reason": "The played window features the husband/smoothie scene and end card. It does not contain any visual or spoken mention of building a first grocery basket or checking delivery for a ZIP code."
+  },
+  {
+   "ad_variant_id": "ad_221",
+   "meets_requirement": false,
+   "timestamp": "00:05.4-00:10.0",
+   "what_is_visible": "A scene with kids gathered around a table eating snacks while asking for capicola, followed by an end card with an Amazon Grocery paper bag.",
+   "reason": "The played window features the kids snacking scene and end card. It does not contain any visual or spoken mention of building a first grocery basket or checking delivery for a ZIP code."
+  }
+ ],
+ "approved_ad_variant_id": null,
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_435",
+  "input_tokens": 2977,
+  "output_tokens": 311,
+  "thinking_tokens": 0,
+  "retries": 1,
+  "latency_s": 3.51
+ }
+}

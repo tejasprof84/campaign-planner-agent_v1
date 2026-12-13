@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad creative must use the local language (Telugu) for the Hyderabad account placement to support the first-order app campaign.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_216",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A still image of a man in a black Nike polo shirt with English ad copy.",
+   "reason": "The ad copy is in English, which does not meet the requirement for the local language (Telugu) placement in Hyderabad."
+  },
+  {
+   "ad_variant_id": "ad_217",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A still image of a man in a black Nike polo shirt with Telugu ad copy.",
+   "reason": "The ad copy is correctly localized to Telugu, meeting the placement requirement for the Hyderabad account. The comparison supports that localized copy is ready for rollout. A useful next test would be to A/B test the image of the polo shirt against a different apparel category while keeping the Telugu copy and first-order offer fixed."
+  }
+ ],
+ "approved_ad_variant_id": "ad_217",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_455",
+  "input_tokens": 2554,
+  "output_tokens": 292,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 2.72
+ }
+}

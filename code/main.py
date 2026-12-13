@@ -89,7 +89,8 @@ def run(req_path, out_path, trace_dir, mode, limit, workers):
     summary = {"requests": len(reqs), "mode": mode,
                "model_cases": sum(recs[r["case_id"]]["mode"] == "model" for r in reqs),
                "fallback_cases": [r["case_id"] for r in reqs if recs[r["case_id"]]["mode"] == "fallback"],
-               "calls": [recs[r["case_id"]].get("meta") for r in reqs if recs[r["case_id"]].get("meta")],
+               "calls": [recs[r["case_id"]].get("meta") for r in reqs if recs[r["case_id"]].get("meta")]
+                        + [recs[r["case_id"]]["rewrite_meta"] for r in reqs if recs[r["case_id"]].get("rewrite_meta")],
                "multimodal_calls": [dict(recs[r["case_id"]]["multimodal"]["_meta"], case_id=r["case_id"]) for r in reqs
                                     if isinstance(recs[r["case_id"]].get("multimodal"), dict) and recs[r["case_id"]]["multimodal"].get("_meta")],
                "repairs": {r["case_id"]: recs[r["case_id"]].get("repairs") for r in reqs if recs[r["case_id"]].get("repairs")}}

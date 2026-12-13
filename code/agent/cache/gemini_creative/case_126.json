@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad must show the starter workflow being built, checked, and verified, along with workspace creative branding for Lovable.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_198",
+   "meets_requirement": true,
+   "timestamp": "00:06.3-00:11.5",
+   "what_is_visible": "The full interactive UI shift schedule interface showing shift management, attendance checking ('In 5:58a'), approving time off ('Approved'), the tagline 'One schedule the whole team can see' at 00:10.0, and end screen 'Build what you need with Lovable' at 00:11.5.",
+   "reason": "This played window shows the shift schedule workflow working, verified actions ('Approved', 'In 5:58a'), and ends on the Lovable brand creative logo."
+  },
+  {
+   "ad_variant_id": "ad_199",
+   "meets_requirement": false,
+   "timestamp": "00:00.0-00:05.2",
+   "what_is_visible": "Group chat prompt 'Still sorting shifts in the group chat?' followed by typing text prompt 'Create a shared shift schedule with attendance and leave' into the input box.",
+   "reason": "This played window only shows the problem prompt and initial text input generation. It cuts off before showing the working workflow result and final brand creative."
+  }
+ ],
+ "approved_ad_variant_id": "ad_198",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_126",
+  "input_tokens": 2989,
+  "output_tokens": 364,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.83
+ }
+}

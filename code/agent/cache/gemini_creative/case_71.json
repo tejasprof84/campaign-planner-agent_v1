@@ -1,0 +1,31 @@
+{
+ "requirement": "The clip must clearly demonstrate JBL Soundgear Clips staying securely on the ear during an active workout context.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_200",
+   "meets_requirement": true,
+   "timestamp": "00:01.0-00:03.0",
+   "what_is_visible": "A runner wearing JBL Soundgear Clips on her ears while actively running and giving running form tips outdoors.",
+   "reason": "The clip shows the open-ear clip-on earbud securely in place on the ear while the person is actively running during a workout."
+  },
+  {
+   "ad_variant_id": "ad_201",
+   "meets_requirement": true,
+   "timestamp": "00:32.0-00:34.0",
+   "what_is_visible": "A close-up shot of a runner wearing JBL Soundgear Clips on her ear while running outside during a 5K.",
+   "reason": "The clip clearly displays the product fitted on the ear while actively participating in a running event."
+  }
+ ],
+ "approved_ad_variant_id": "ad_201",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_71",
+  "input_tokens": 10170,
+  "output_tokens": 285,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 5.3
+ }
+}

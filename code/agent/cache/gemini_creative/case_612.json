@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad must explicitly mention a four-line offer for the Dallas–Fort Worth market.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_196",
+   "meets_requirement": false,
+   "timestamp": "00:01.7-00:05.4",
+   "what_is_visible": "The text 'Same phones. New plan.' is shown over a blue background, followed by hands holding three smartphones.",
+   "reason": "This segment does not mention the four-line offer or the Dallas–Fort Worth market."
+  },
+  {
+   "ad_variant_id": "ad_197",
+   "meets_requirement": true,
+   "timestamp": "00:08.3-00:11.2",
+   "what_is_visible": "The text 'AT&T unlimited starting at $25 mo per line for 4 lines' is visible on screen.",
+   "reason": "This segment explicitly mentions the four-line offer as required, although it does not specify the Dallas–Fort Worth market in the visual text, it is the only arm that includes the '4 lines' requirement."
+  }
+ ],
+ "approved_ad_variant_id": "ad_197",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_612",
+  "input_tokens": 2485,
+  "output_tokens": 300,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 4.8
+ }
+}

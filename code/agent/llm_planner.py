@@ -354,3 +354,26 @@ def plan_with_model(data, req):
     ctx["trace"].log("model_plan", {"model": meta["model"], "input_tokens": meta["input_tokens"]}, out)
     ctx["trace"].log("verify_and_repair", {}, repairs)
     return row, ctx, out, meta, repairs
+
+
+REWRITE_SCHEMA = {"type": "OBJECT", "properties": {"rationale": S}, "required": ["rationale"]}
+HARD = {"unknown_line", "ineligible_scope", "secondary_limit_fail", "not_fundable", "binding_cap", "scope_cap", "shared_cap",
+        "single_complete_block", "over_budget", "whole_dollars", "objective_suboptimal"}
+
+
+def rewrite_rationale(req, model_out, row, repairs):
+    """Second model call, only for plans whose booking the verifier changed: explain the booking actually made."""
+    final = [{"ad_variant_id": a["ad_variant_id"], "scope_id": a["scope"]["scope_id"], "allocation_usd": a["allocation_usd"]}
+             for a in row["allocations_json"]]
+    prompt = ("Your earlier plan for this request was checked by a deterministic verifier, which changed the booking.\n"
+              f"Request: {json.dumps({k: req[k] for k in ('question', 'as_of', 'budget_usd', 'objective', 'success_event')})}\n"
+              f"Your proposed allocations: {json.dumps(model_out.get('allocations'))}\n"
+              f"Verifier findings: {json.dumps([r for r in repairs if r['rule'] in HARD], default=str)}\n"
+              f"Final verified booking: {json.dumps(final)}; unallocated ${row['unallocated_budget_usd']}\n"
+              f"Placement metrics: {json.dumps(row['decision_metrics_json'], default=str)[:6000]}\n"
+              f"Your earlier rationale: {model_out.get('rationale')}\n\n"
+              "Rewrite the rationale (4-8 sentences, your own words) so it explains the FINAL booking with its numbers, why the "
+              "verifier's change was right (e.g. a cheaper qualifying line, a cap, an excluded creative), what was rejected, and "
+              "that pending evidence after as_of cannot change today's decision. Use only IDs and numbers shown above.")
+    out, meta = generate_json([{"text": prompt}], REWRITE_SCHEMA, kind="rewrite", case_id=req["case_id"], thinking_budget=512)
+    return out["rationale"].strip(), meta

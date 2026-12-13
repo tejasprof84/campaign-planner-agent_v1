@@ -1,0 +1,31 @@
+{
+ "requirement": "The California trade-in placement needs one existing iPhone render.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_214",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "Black smartphone render with a wide top camera island housing three lenses, flash, and sensor.",
+   "reason": "The image displays an unreleased/fictional concept design featuring a wide horizontal camera module rather than an existing iPhone model."
+  },
+  {
+   "ad_variant_id": "ad_215",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "White/silver smartphone render with a wide top camera island housing three lenses, flash, and sensor.",
+   "reason": "The image displays an unreleased/fictional concept design featuring a wide horizontal camera module rather than an existing iPhone model."
+  }
+ ],
+ "approved_ad_variant_id": null,
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_93",
+  "input_tokens": 2474,
+  "output_tokens": 803,
+  "thinking_tokens": 563,
+  "retries": 0,
+  "latency_s": 5.35
+ }
+}

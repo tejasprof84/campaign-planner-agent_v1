@@ -1,0 +1,31 @@
+{
+ "requirement": "Show a Stripe Payment Link workflow featuring test mode checkout or completed test-mode setup.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_204",
+   "meets_requirement": false,
+   "timestamp": "00:20.7-00:24.5",
+   "what_is_visible": "End screen displaying blue background text 'Start selling in minutes with payment links' and 'stripe Get started today'.",
+   "reason": "The played window only shows the generic animated end card without showing any actual test-mode payment link creation or checkout."
+  },
+  {
+   "ad_variant_id": "ad_205",
+   "meets_requirement": true,
+   "timestamp": "00:26.0-00:30.0",
+   "what_is_visible": "Stripe dashboard overview with test mode API keys visible ('pk_test_...', 'sk_test_...') and completed test payment metrics.",
+   "reason": "Shows the Stripe dashboard with active test-mode setup and completed test payments."
+  }
+ ],
+ "approved_ad_variant_id": "ad_205",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_376",
+  "input_tokens": 6889,
+  "output_tokens": 280,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 6.04
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requirement": "The creative must feature a guide cover that matches the 'US engineering audience' targeting and the 'managing API sprawl' message, ensuring the specific guide title on the cover aligns with the general engineering audience rather than a niche vertical.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_210",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A guide cover titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'.",
+   "reason": "This variant is tailored specifically for 'Financial Services', which is too narrow for the requested general 'US engineering audience' placement."
+  },
+  {
+   "ad_variant_id": "ad_211",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default'.",
+   "reason": "This variant uses a general 'API Platform Engineering' title that matches the broad engineering audience and the specific 'API sprawl' message requested."
+  }
+ ],
+ "approved_ad_variant_id": "ad_211",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_579",
+  "input_tokens": 2466,
+  "output_tokens": 285,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 2.71
+ }
+}

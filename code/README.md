@@ -1,16 +1,24 @@
 # Are the Campaigns Working? — campaign-planning agent
 
-A deterministic, evidence-first agent that writes one budget plan per marketing request,
-plus an independent evaluator that re-derives and checks every plan.
+An AI planning agent: **Gemini plans, deterministic tools verify.** For each marketing request the
+tools assemble a source-tagged evidence bundle under the `as_of` cutoff; one Gemini call decides the
+booking and writes the rationale, creative recommendations and comparison findings; the deterministic
+layer then verifies the model's plan against every hard constraint, repairs violations and counts
+each repair. An independent evaluator re-derives and checks every plan.
 
 ## Setup and run
 
-Requirements: Python 3.10+ (standard library only for the agent and evaluator;
-`opencv-python` + `numpy` are needed only for the optional creative contact-sheet tool).
+Requirements: Python 3.10+, `requests`, and a Gemini API key in the environment
+(`setx GEMINI_API_KEY ...` on Windows / `export GEMINI_API_KEY=...`; it is never written to disk).
+`opencv-python` + `numpy` are needed only for the optional creative contact-sheet tool.
 
 ```bash
 # from the repository root (dataset/ must be present)
+python code/main.py --limit 20           # smoke test
 python code/main.py                      # -> output.csv (repo root) + code/traces/<case_id>.json
+python code/repair_pass.py && python code/main.py   # rewrite rationales of repaired plans, re-assemble (no new plan calls)
+python code/evaluation/usage.py          # -> code/evaluation/usage_report.md (real token counts)
+python code/main.py --mode det           # deterministic planner only (no model calls)
 python code/evaluation/main.py --calibrate   # -> code/evaluation/evaluation.md
 python code/harness.py                   # sample decision-metric check (270/270)
 python code/alloc_check.py               # sample allocation check (37/37)
@@ -18,7 +26,23 @@ python code/alloc_check.py               # sample allocation check (37/37)
 
 `pip install -r code/requirements.txt` installs the optional tool dependencies.
 
-## How the agent works
+## Model as planner, tools as verifier
+
+| Stage | Module | What happens |
+|---|---|---|
+| Evidence bundle | `agent/llm_planner.py: build_context` | Every campaign placement with spend, confirmed outcomes, cost per outcome, secondary rate and limit check, binding cap, pending reports with settle dates, limits not yet binding, completed A/B arms, video-segment observations, peer ads, parsed booking rules and test quotes, each tagged with its `source_id`. |
+| Multimodal creative review | `agent/creative_mm.py` | For the 30 go-live placement questions, the real video/image bytes of each arm go to Gemini with the played window; verdicts are cached per case. |
+| Plan (1 call per case) | `agent/llm_planner.py: plan_with_model` | Gemini (structured JSON output with a response schema) returns allocations, creative recommendations, comparison findings, proposed test, the source_ids it relied on, and the rationale. |
+| Verify and repair | `agent/llm_planner.py: verify/assemble` | Unknown/ineligible/unfundable lines dropped, secondary-limit failures dropped, binding/scope/shared caps clamped, whole dollars, single-block rules, budget reconciliation, invented IDs removed, objective optimality checked against the deterministic optimum; each repair recorded by rule. |
+| Rewrite (repaired cases only) | `repair_pass.py` | When the booking changed, a second call rewrites the rationale for the verified booking. |
+| Resilience | `main.py`, `agent/llm.py` | Thread pool (8), retry with backoff on 429/5xx, model chain when a daily free-tier quota runs out, per-case checkpoints in `code/runs/checkpoints/` (restart skips finished cases), deterministic fallback per case. |
+
+Models: `gemini-3.5-flash-lite` for planning (chain: `gemini-3.1-flash-lite`, `gemma-4-31b-it`); the
+first 14 cases were planned with `gemini-3.8-flash` before its 20-request/day free-tier quota ran out;
+multimodal review uses `gemini-3.5-flash` (chain: 3.6-flash, 3-flash-preview). The model used for each
+case is in its trace. Repair rates are in `evaluation/evaluation.md`, tokens and cost in `evaluation/usage_report.md`.
+
+## How the deterministic tools work
 
 `code/agent/` is a tool pipeline; every call is logged per case in `code/traces/`.
 

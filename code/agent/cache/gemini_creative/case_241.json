@@ -1,0 +1,31 @@
+{
+ "requirement": "The guide cover featured in the ad must match a general US engineering audience offer, rather than being specific to Financial Services.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_210",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "Postman graphic featuring headline 'A faster way to tame API sprawl.' and book cover titled 'Platform Engineering for Financial Services: From API Sprawl to Governed by Default'.",
+   "reason": "The guide cover specifically targets 'Financial Services', making it overly niche/mismatched for a general US engineering audience placement."
+  },
+  {
+   "ad_variant_id": "ad_211",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "Postman graphic featuring headline 'A faster way to tame API sprawl.' and book cover titled 'API Platform Engineering: From API Sprawl to Governed by Default'.",
+   "reason": "The guide cover titled 'API Platform Engineering: From API Sprawl to Governed by Default' accurately targets general engineering audiences without industry-specific restrictions."
+  }
+ ],
+ "approved_ad_variant_id": "ad_211",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_241",
+  "input_tokens": 2466,
+  "output_tokens": 295,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.37
+ }
+}

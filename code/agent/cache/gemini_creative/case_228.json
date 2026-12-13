@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad must display the Lovable brand logo and name along with end-card messaging showing the built workspace/app creation.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_198",
+   "meets_requirement": true,
+   "timestamp": "00:10.0-00:11.5",
+   "what_is_visible": "The full shift schedule UI screen with headline 'One schedule the whole team can see', followed by the Lovable logo and text 'Build what you need with Lovable'.",
+   "reason": "This played window contains the complete workflow output UI and the final end-card featuring the Lovable brand name and logo."
+  },
+  {
+   "ad_variant_id": "ad_199",
+   "meets_requirement": false,
+   "timestamp": "00:00.0-00:05.2",
+   "what_is_visible": "Group chat prompt screen and text input prompt 'Create a shared shift schedule with attendance and leave'.",
+   "reason": "This played window stops before showing the generated workspace schedule UI and the Lovable branding end-card."
+  }
+ ],
+ "approved_ad_variant_id": "ad_198",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_228",
+  "input_tokens": 2989,
+  "output_tokens": 298,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.01
+ }
+}

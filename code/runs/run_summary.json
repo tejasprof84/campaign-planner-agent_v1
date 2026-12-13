@@ -1,30 +1,7729 @@
 {
- "requests": 20,
+ "requests": 500,
  "mode": "model",
- "model_cases": 0,
- "fallback_cases": [
-  "case_36",
-  "case_37",
-  "case_38",
-  "case_41",
-  "case_43",
-  "case_44",
-  "case_46",
-  "case_47",
-  "case_48",
-  "case_49",
-  "case_50",
-  "case_52",
-  "case_54",
-  "case_55",
-  "case_57",
-  "case_58",
-  "case_59",
-  "case_60",
-  "case_61",
-  "case_62"
+ "model_cases": 500,
+ "fallback_cases": [],
+ "calls": [
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_36",
+   "input_tokens": 1965,
+   "output_tokens": 686,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 33.42
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_37",
+   "input_tokens": 2244,
+   "output_tokens": 911,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 28.19
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_38",
+   "input_tokens": 1853,
+   "output_tokens": 662,
+   "thinking_tokens": 0,
+   "retries": 1,
+   "latency_s": 34.63
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_41",
+   "input_tokens": 2245,
+   "output_tokens": 749,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 44.04
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_43",
+   "input_tokens": 1783,
+   "output_tokens": 651,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 34.81
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_44",
+   "input_tokens": 1939,
+   "output_tokens": 771,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 35.51
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_46",
+   "input_tokens": 2157,
+   "output_tokens": 680,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 34.39
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_47",
+   "input_tokens": 2101,
+   "output_tokens": 686,
+   "thinking_tokens": 0,
+   "retries": 3,
+   "latency_s": 24.56
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_48",
+   "input_tokens": 2165,
+   "output_tokens": 848,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 36.52
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_49",
+   "input_tokens": 2081,
+   "output_tokens": 658,
+   "thinking_tokens": 0,
+   "retries": 1,
+   "latency_s": 27.33
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_50",
+   "input_tokens": 2495,
+   "output_tokens": 1024,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 35.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_52",
+   "input_tokens": 2704,
+   "output_tokens": 3180,
+   "thinking_tokens": 2399,
+   "retries": 0,
+   "latency_s": 8.65
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_54",
+   "input_tokens": 2355,
+   "output_tokens": 708,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 24.62
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_55",
+   "input_tokens": 2022,
+   "output_tokens": 764,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 28.9
+  },
+  {
+   "model": "gemini-3.8-flash",
+   "kind": "plan",
+   "case_id": "case_57",
+   "input_tokens": 2336,
+   "output_tokens": 680,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 24.37
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_58",
+   "input_tokens": 2456,
+   "output_tokens": 2777,
+   "thinking_tokens": 1914,
+   "retries": 0,
+   "latency_s": 7.01
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_59",
+   "input_tokens": 2617,
+   "output_tokens": 2384,
+   "thinking_tokens": 1921,
+   "retries": 0,
+   "latency_s": 6.66
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_60",
+   "input_tokens": 1908,
+   "output_tokens": 2006,
+   "thinking_tokens": 1627,
+   "retries": 0,
+   "latency_s": 5.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_61",
+   "input_tokens": 1979,
+   "output_tokens": 1722,
+   "thinking_tokens": 1200,
+   "retries": 0,
+   "latency_s": 4.96
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_62",
+   "input_tokens": 2126,
+   "output_tokens": 3104,
+   "thinking_tokens": 2592,
+   "retries": 0,
+   "latency_s": 8.04
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_63",
+   "input_tokens": 2448,
+   "output_tokens": 1714,
+   "thinking_tokens": 1124,
+   "retries": 0,
+   "latency_s": 5.46
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_64",
+   "input_tokens": 1968,
+   "output_tokens": 1460,
+   "thinking_tokens": 974,
+   "retries": 0,
+   "latency_s": 4.46
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_65",
+   "input_tokens": 1799,
+   "output_tokens": 523,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.33
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_67",
+   "input_tokens": 1980,
+   "output_tokens": 1665,
+   "thinking_tokens": 1184,
+   "retries": 0,
+   "latency_s": 4.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_68",
+   "input_tokens": 2297,
+   "output_tokens": 2475,
+   "thinking_tokens": 1945,
+   "retries": 0,
+   "latency_s": 6.43
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_70",
+   "input_tokens": 1778,
+   "output_tokens": 581,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_71",
+   "input_tokens": 3667,
+   "output_tokens": 2293,
+   "thinking_tokens": 1495,
+   "retries": 0,
+   "latency_s": 6.3
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_72",
+   "input_tokens": 2252,
+   "output_tokens": 2828,
+   "thinking_tokens": 2067,
+   "retries": 0,
+   "latency_s": 7.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_73",
+   "input_tokens": 2245,
+   "output_tokens": 1702,
+   "thinking_tokens": 1194,
+   "retries": 0,
+   "latency_s": 5.13
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_74",
+   "input_tokens": 1806,
+   "output_tokens": 2450,
+   "thinking_tokens": 1867,
+   "retries": 0,
+   "latency_s": 6.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_75",
+   "input_tokens": 2538,
+   "output_tokens": 2054,
+   "thinking_tokens": 1448,
+   "retries": 2,
+   "latency_s": 6.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_76",
+   "input_tokens": 2026,
+   "output_tokens": 1525,
+   "thinking_tokens": 1012,
+   "retries": 4,
+   "latency_s": 4.94
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_77",
+   "input_tokens": 2146,
+   "output_tokens": 2599,
+   "thinking_tokens": 1978,
+   "retries": 2,
+   "latency_s": 6.94
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_78",
+   "input_tokens": 3438,
+   "output_tokens": 2546,
+   "thinking_tokens": 1734,
+   "retries": 0,
+   "latency_s": 7.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_80",
+   "input_tokens": 2220,
+   "output_tokens": 2191,
+   "thinking_tokens": 1351,
+   "retries": 0,
+   "latency_s": 6.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_81",
+   "input_tokens": 1861,
+   "output_tokens": 1887,
+   "thinking_tokens": 1308,
+   "retries": 4,
+   "latency_s": 5.11
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_82",
+   "input_tokens": 2343,
+   "output_tokens": 2489,
+   "thinking_tokens": 1688,
+   "retries": 4,
+   "latency_s": 6.93
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_83",
+   "input_tokens": 2040,
+   "output_tokens": 1949,
+   "thinking_tokens": 1469,
+   "retries": 3,
+   "latency_s": 5.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_85",
+   "input_tokens": 2230,
+   "output_tokens": 2538,
+   "thinking_tokens": 1706,
+   "retries": 1,
+   "latency_s": 6.74
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_86",
+   "input_tokens": 3676,
+   "output_tokens": 1446,
+   "thinking_tokens": 624,
+   "retries": 0,
+   "latency_s": 4.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_87",
+   "input_tokens": 1857,
+   "output_tokens": 2612,
+   "thinking_tokens": 2188,
+   "retries": 0,
+   "latency_s": 7.18
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_88",
+   "input_tokens": 2495,
+   "output_tokens": 2780,
+   "thinking_tokens": 2282,
+   "retries": 0,
+   "latency_s": 6.82
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_89",
+   "input_tokens": 2760,
+   "output_tokens": 2409,
+   "thinking_tokens": 1741,
+   "retries": 0,
+   "latency_s": 6.82
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_90",
+   "input_tokens": 2414,
+   "output_tokens": 498,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.41
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_91",
+   "input_tokens": 2366,
+   "output_tokens": 3860,
+   "thinking_tokens": 3167,
+   "retries": 0,
+   "latency_s": 10.69
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_93",
+   "input_tokens": 3355,
+   "output_tokens": 3186,
+   "thinking_tokens": 2353,
+   "retries": 0,
+   "latency_s": 8.25
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_94",
+   "input_tokens": 2083,
+   "output_tokens": 2032,
+   "thinking_tokens": 1549,
+   "retries": 0,
+   "latency_s": 5.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_99",
+   "input_tokens": 2272,
+   "output_tokens": 2228,
+   "thinking_tokens": 1689,
+   "retries": 0,
+   "latency_s": 6.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_100",
+   "input_tokens": 2637,
+   "output_tokens": 2984,
+   "thinking_tokens": 2131,
+   "retries": 0,
+   "latency_s": 7.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_101",
+   "input_tokens": 2622,
+   "output_tokens": 2670,
+   "thinking_tokens": 2022,
+   "retries": 0,
+   "latency_s": 7.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_102",
+   "input_tokens": 1816,
+   "output_tokens": 2981,
+   "thinking_tokens": 2364,
+   "retries": 0,
+   "latency_s": 8.07
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_103",
+   "input_tokens": 2584,
+   "output_tokens": 2163,
+   "thinking_tokens": 1644,
+   "retries": 0,
+   "latency_s": 5.81
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_106",
+   "input_tokens": 2315,
+   "output_tokens": 2758,
+   "thinking_tokens": 2000,
+   "retries": 0,
+   "latency_s": 7.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_107",
+   "input_tokens": 2437,
+   "output_tokens": 1907,
+   "thinking_tokens": 1102,
+   "retries": 4,
+   "latency_s": 5.51
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "plan",
+   "case_id": "case_109",
+   "input_tokens": 1972,
+   "output_tokens": 561,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 4.58
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_111",
+   "input_tokens": 1897,
+   "output_tokens": 2002,
+   "thinking_tokens": 1453,
+   "retries": 1,
+   "latency_s": 5.63
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_112",
+   "input_tokens": 2179,
+   "output_tokens": 2342,
+   "thinking_tokens": 1774,
+   "retries": 0,
+   "latency_s": 6.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_113",
+   "input_tokens": 2368,
+   "output_tokens": 3416,
+   "thinking_tokens": 2599,
+   "retries": 0,
+   "latency_s": 9.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_114",
+   "input_tokens": 1737,
+   "output_tokens": 2571,
+   "thinking_tokens": 1980,
+   "retries": 0,
+   "latency_s": 7.34
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_115",
+   "input_tokens": 2129,
+   "output_tokens": 2071,
+   "thinking_tokens": 1478,
+   "retries": 0,
+   "latency_s": 6.15
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_116",
+   "input_tokens": 1908,
+   "output_tokens": 583,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.49
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_117",
+   "input_tokens": 2827,
+   "output_tokens": 1550,
+   "thinking_tokens": 999,
+   "retries": 0,
+   "latency_s": 4.65
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_118",
+   "input_tokens": 1796,
+   "output_tokens": 546,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_119",
+   "input_tokens": 2030,
+   "output_tokens": 1686,
+   "thinking_tokens": 1008,
+   "retries": 0,
+   "latency_s": 5.01
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_121",
+   "input_tokens": 2447,
+   "output_tokens": 4605,
+   "thinking_tokens": 3757,
+   "retries": 0,
+   "latency_s": 12.27
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_122",
+   "input_tokens": 2510,
+   "output_tokens": 2466,
+   "thinking_tokens": 1577,
+   "retries": 0,
+   "latency_s": 7.08
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_123",
+   "input_tokens": 2211,
+   "output_tokens": 1976,
+   "thinking_tokens": 1262,
+   "retries": 0,
+   "latency_s": 5.69
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_124",
+   "input_tokens": 2043,
+   "output_tokens": 2043,
+   "thinking_tokens": 1400,
+   "retries": 0,
+   "latency_s": 5.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_126",
+   "input_tokens": 3686,
+   "output_tokens": 2546,
+   "thinking_tokens": 1713,
+   "retries": 0,
+   "latency_s": 6.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_127",
+   "input_tokens": 3875,
+   "output_tokens": 797,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.04
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_128",
+   "input_tokens": 2285,
+   "output_tokens": 3150,
+   "thinking_tokens": 2209,
+   "retries": 0,
+   "latency_s": 7.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_129",
+   "input_tokens": 1881,
+   "output_tokens": 2672,
+   "thinking_tokens": 2358,
+   "retries": 0,
+   "latency_s": 7.14
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_131",
+   "input_tokens": 2329,
+   "output_tokens": 2420,
+   "thinking_tokens": 1774,
+   "retries": 4,
+   "latency_s": 6.95
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_132",
+   "input_tokens": 2013,
+   "output_tokens": 443,
+   "thinking_tokens": 0,
+   "retries": 3,
+   "latency_s": 2.0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_133",
+   "input_tokens": 2277,
+   "output_tokens": 2289,
+   "thinking_tokens": 1719,
+   "retries": 0,
+   "latency_s": 6.15
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_134",
+   "input_tokens": 2254,
+   "output_tokens": 2053,
+   "thinking_tokens": 1360,
+   "retries": 0,
+   "latency_s": 5.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_135",
+   "input_tokens": 1805,
+   "output_tokens": 1604,
+   "thinking_tokens": 1098,
+   "retries": 0,
+   "latency_s": 4.04
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_138",
+   "input_tokens": 2592,
+   "output_tokens": 5301,
+   "thinking_tokens": 4460,
+   "retries": 0,
+   "latency_s": 13.9
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_139",
+   "input_tokens": 1824,
+   "output_tokens": 560,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_140",
+   "input_tokens": 2288,
+   "output_tokens": 2146,
+   "thinking_tokens": 1584,
+   "retries": 0,
+   "latency_s": 5.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_141",
+   "input_tokens": 1933,
+   "output_tokens": 1927,
+   "thinking_tokens": 1551,
+   "retries": 0,
+   "latency_s": 5.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_142",
+   "input_tokens": 2279,
+   "output_tokens": 1974,
+   "thinking_tokens": 1355,
+   "retries": 0,
+   "latency_s": 5.81
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_143",
+   "input_tokens": 2323,
+   "output_tokens": 852,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.96
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_145",
+   "input_tokens": 2574,
+   "output_tokens": 2057,
+   "thinking_tokens": 1517,
+   "retries": 0,
+   "latency_s": 5.73
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_147",
+   "input_tokens": 1874,
+   "output_tokens": 2491,
+   "thinking_tokens": 1994,
+   "retries": 0,
+   "latency_s": 6.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_148",
+   "input_tokens": 2066,
+   "output_tokens": 2057,
+   "thinking_tokens": 1451,
+   "retries": 0,
+   "latency_s": 5.66
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_149",
+   "input_tokens": 1776,
+   "output_tokens": 606,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_150",
+   "input_tokens": 2387,
+   "output_tokens": 2579,
+   "thinking_tokens": 1976,
+   "retries": 0,
+   "latency_s": 6.86
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "plan",
+   "case_id": "case_151",
+   "input_tokens": 1988,
+   "output_tokens": 508,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.7
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_152",
+   "input_tokens": 2484,
+   "output_tokens": 2324,
+   "thinking_tokens": 1816,
+   "retries": 0,
+   "latency_s": 6.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_153",
+   "input_tokens": 2444,
+   "output_tokens": 2536,
+   "thinking_tokens": 1716,
+   "retries": 4,
+   "latency_s": 6.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_155",
+   "input_tokens": 1983,
+   "output_tokens": 2053,
+   "thinking_tokens": 1503,
+   "retries": 0,
+   "latency_s": 5.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_156",
+   "input_tokens": 2304,
+   "output_tokens": 3357,
+   "thinking_tokens": 2561,
+   "retries": 0,
+   "latency_s": 8.57
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_157",
+   "input_tokens": 1972,
+   "output_tokens": 2120,
+   "thinking_tokens": 1614,
+   "retries": 0,
+   "latency_s": 5.85
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_158",
+   "input_tokens": 1916,
+   "output_tokens": 2505,
+   "thinking_tokens": 2057,
+   "retries": 0,
+   "latency_s": 6.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_160",
+   "input_tokens": 2369,
+   "output_tokens": 2133,
+   "thinking_tokens": 1425,
+   "retries": 0,
+   "latency_s": 6.05
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_161",
+   "input_tokens": 2462,
+   "output_tokens": 825,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.01
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_162",
+   "input_tokens": 2530,
+   "output_tokens": 1882,
+   "thinking_tokens": 1396,
+   "retries": 0,
+   "latency_s": 5.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_164",
+   "input_tokens": 1931,
+   "output_tokens": 1531,
+   "thinking_tokens": 1069,
+   "retries": 0,
+   "latency_s": 4.73
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_165",
+   "input_tokens": 2344,
+   "output_tokens": 2734,
+   "thinking_tokens": 1911,
+   "retries": 0,
+   "latency_s": 6.88
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_166",
+   "input_tokens": 2179,
+   "output_tokens": 2301,
+   "thinking_tokens": 1629,
+   "retries": 0,
+   "latency_s": 5.93
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_168",
+   "input_tokens": 2149,
+   "output_tokens": 2714,
+   "thinking_tokens": 2079,
+   "retries": 0,
+   "latency_s": 7.21
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_169",
+   "input_tokens": 2702,
+   "output_tokens": 2800,
+   "thinking_tokens": 2231,
+   "retries": 0,
+   "latency_s": 7.0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_170",
+   "input_tokens": 2271,
+   "output_tokens": 2258,
+   "thinking_tokens": 1586,
+   "retries": 0,
+   "latency_s": 6.21
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_171",
+   "input_tokens": 1932,
+   "output_tokens": 1607,
+   "thinking_tokens": 1128,
+   "retries": 0,
+   "latency_s": 4.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_172",
+   "input_tokens": 2075,
+   "output_tokens": 1899,
+   "thinking_tokens": 1224,
+   "retries": 0,
+   "latency_s": 5.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_173",
+   "input_tokens": 2351,
+   "output_tokens": 2312,
+   "thinking_tokens": 1795,
+   "retries": 1,
+   "latency_s": 6.2
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_175",
+   "input_tokens": 2389,
+   "output_tokens": 2182,
+   "thinking_tokens": 1636,
+   "retries": 0,
+   "latency_s": 5.57
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_176",
+   "input_tokens": 2289,
+   "output_tokens": 1994,
+   "thinking_tokens": 1285,
+   "retries": 2,
+   "latency_s": 5.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_177",
+   "input_tokens": 1908,
+   "output_tokens": 2299,
+   "thinking_tokens": 1733,
+   "retries": 4,
+   "latency_s": 6.65
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_178",
+   "input_tokens": 2709,
+   "output_tokens": 2131,
+   "thinking_tokens": 1742,
+   "retries": 0,
+   "latency_s": 6.03
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_179",
+   "input_tokens": 1925,
+   "output_tokens": 540,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.44
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_180",
+   "input_tokens": 2029,
+   "output_tokens": 2128,
+   "thinking_tokens": 1553,
+   "retries": 0,
+   "latency_s": 5.76
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_182",
+   "input_tokens": 2444,
+   "output_tokens": 4151,
+   "thinking_tokens": 3362,
+   "retries": 0,
+   "latency_s": 10.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_183",
+   "input_tokens": 2993,
+   "output_tokens": 1768,
+   "thinking_tokens": 1305,
+   "retries": 0,
+   "latency_s": 4.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_184",
+   "input_tokens": 2261,
+   "output_tokens": 886,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.88
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_188",
+   "input_tokens": 2802,
+   "output_tokens": 2671,
+   "thinking_tokens": 2239,
+   "retries": 0,
+   "latency_s": 7.35
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_189",
+   "input_tokens": 2071,
+   "output_tokens": 1721,
+   "thinking_tokens": 1039,
+   "retries": 0,
+   "latency_s": 4.83
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_190",
+   "input_tokens": 2434,
+   "output_tokens": 2424,
+   "thinking_tokens": 1696,
+   "retries": 0,
+   "latency_s": 6.46
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_191",
+   "input_tokens": 2101,
+   "output_tokens": 2298,
+   "thinking_tokens": 1686,
+   "retries": 0,
+   "latency_s": 6.34
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_192",
+   "input_tokens": 3705,
+   "output_tokens": 2760,
+   "thinking_tokens": 1829,
+   "retries": 0,
+   "latency_s": 7.6
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_193",
+   "input_tokens": 2423,
+   "output_tokens": 2548,
+   "thinking_tokens": 1778,
+   "retries": 0,
+   "latency_s": 6.71
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_195",
+   "input_tokens": 2660,
+   "output_tokens": 2472,
+   "thinking_tokens": 1888,
+   "retries": 0,
+   "latency_s": 6.71
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_196",
+   "input_tokens": 2151,
+   "output_tokens": 3631,
+   "thinking_tokens": 2823,
+   "retries": 0,
+   "latency_s": 9.23
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "plan",
+   "case_id": "case_197",
+   "input_tokens": 2359,
+   "output_tokens": 1337,
+   "thinking_tokens": 747,
+   "retries": 0,
+   "latency_s": 4.59
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_198",
+   "input_tokens": 2240,
+   "output_tokens": 1903,
+   "thinking_tokens": 1327,
+   "retries": 1,
+   "latency_s": 5.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_199",
+   "input_tokens": 2017,
+   "output_tokens": 1967,
+   "thinking_tokens": 1382,
+   "retries": 3,
+   "latency_s": 5.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_200",
+   "input_tokens": 2200,
+   "output_tokens": 2943,
+   "thinking_tokens": 2217,
+   "retries": 0,
+   "latency_s": 8.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_201",
+   "input_tokens": 2260,
+   "output_tokens": 2924,
+   "thinking_tokens": 2260,
+   "retries": 0,
+   "latency_s": 7.76
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_202",
+   "input_tokens": 1938,
+   "output_tokens": 1784,
+   "thinking_tokens": 1240,
+   "retries": 0,
+   "latency_s": 4.93
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_205",
+   "input_tokens": 2624,
+   "output_tokens": 2572,
+   "thinking_tokens": 1843,
+   "retries": 0,
+   "latency_s": 6.78
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_207",
+   "input_tokens": 2307,
+   "output_tokens": 3090,
+   "thinking_tokens": 2265,
+   "retries": 0,
+   "latency_s": 8.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_208",
+   "input_tokens": 2872,
+   "output_tokens": 2256,
+   "thinking_tokens": 1728,
+   "retries": 0,
+   "latency_s": 5.69
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_209",
+   "input_tokens": 1935,
+   "output_tokens": 1550,
+   "thinking_tokens": 1048,
+   "retries": 0,
+   "latency_s": 4.05
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_210",
+   "input_tokens": 2055,
+   "output_tokens": 2567,
+   "thinking_tokens": 1954,
+   "retries": 0,
+   "latency_s": 6.84
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_211",
+   "input_tokens": 3015,
+   "output_tokens": 1725,
+   "thinking_tokens": 1227,
+   "retries": 0,
+   "latency_s": 4.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_212",
+   "input_tokens": 2377,
+   "output_tokens": 3059,
+   "thinking_tokens": 2438,
+   "retries": 0,
+   "latency_s": 7.88
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_213",
+   "input_tokens": 2325,
+   "output_tokens": 2123,
+   "thinking_tokens": 1579,
+   "retries": 0,
+   "latency_s": 5.82
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_214",
+   "input_tokens": 2384,
+   "output_tokens": 1926,
+   "thinking_tokens": 1375,
+   "retries": 0,
+   "latency_s": 5.44
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_215",
+   "input_tokens": 2317,
+   "output_tokens": 2018,
+   "thinking_tokens": 1518,
+   "retries": 0,
+   "latency_s": 5.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_216",
+   "input_tokens": 3550,
+   "output_tokens": 1767,
+   "thinking_tokens": 885,
+   "retries": 0,
+   "latency_s": 5.19
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_217",
+   "input_tokens": 2206,
+   "output_tokens": 1570,
+   "thinking_tokens": 1030,
+   "retries": 0,
+   "latency_s": 4.66
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_218",
+   "input_tokens": 1820,
+   "output_tokens": 2262,
+   "thinking_tokens": 1727,
+   "retries": 4,
+   "latency_s": 5.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_219",
+   "input_tokens": 2462,
+   "output_tokens": 3986,
+   "thinking_tokens": 3219,
+   "retries": 0,
+   "latency_s": 9.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_221",
+   "input_tokens": 2321,
+   "output_tokens": 2649,
+   "thinking_tokens": 1800,
+   "retries": 0,
+   "latency_s": 6.86
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_222",
+   "input_tokens": 2379,
+   "output_tokens": 2403,
+   "thinking_tokens": 1547,
+   "retries": 0,
+   "latency_s": 6.37
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_224",
+   "input_tokens": 2585,
+   "output_tokens": 2504,
+   "thinking_tokens": 1632,
+   "retries": 0,
+   "latency_s": 6.69
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_225",
+   "input_tokens": 1871,
+   "output_tokens": 1919,
+   "thinking_tokens": 1449,
+   "retries": 0,
+   "latency_s": 5.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_226",
+   "input_tokens": 1968,
+   "output_tokens": 1621,
+   "thinking_tokens": 951,
+   "retries": 0,
+   "latency_s": 4.97
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_227",
+   "input_tokens": 1899,
+   "output_tokens": 2274,
+   "thinking_tokens": 1670,
+   "retries": 0,
+   "latency_s": 6.04
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_228",
+   "input_tokens": 3577,
+   "output_tokens": 1467,
+   "thinking_tokens": 639,
+   "retries": 0,
+   "latency_s": 4.48
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_229",
+   "input_tokens": 2375,
+   "output_tokens": 732,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.72
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_231",
+   "input_tokens": 1913,
+   "output_tokens": 551,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.38
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_232",
+   "input_tokens": 2071,
+   "output_tokens": 2288,
+   "thinking_tokens": 1874,
+   "retries": 0,
+   "latency_s": 5.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_233",
+   "input_tokens": 2542,
+   "output_tokens": 2320,
+   "thinking_tokens": 1577,
+   "retries": 0,
+   "latency_s": 6.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_234",
+   "input_tokens": 2766,
+   "output_tokens": 1728,
+   "thinking_tokens": 1223,
+   "retries": 0,
+   "latency_s": 4.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_235",
+   "input_tokens": 2011,
+   "output_tokens": 2214,
+   "thinking_tokens": 1716,
+   "retries": 0,
+   "latency_s": 6.36
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_236",
+   "input_tokens": 2630,
+   "output_tokens": 3384,
+   "thinking_tokens": 2678,
+   "retries": 0,
+   "latency_s": 9.21
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "plan",
+   "case_id": "case_237",
+   "input_tokens": 2793,
+   "output_tokens": 1473,
+   "thinking_tokens": 941,
+   "retries": 0,
+   "latency_s": 4.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_238",
+   "input_tokens": 1791,
+   "output_tokens": 3412,
+   "thinking_tokens": 2978,
+   "retries": 0,
+   "latency_s": 8.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_240",
+   "input_tokens": 2305,
+   "output_tokens": 2453,
+   "thinking_tokens": 1821,
+   "retries": 0,
+   "latency_s": 6.13
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_241",
+   "input_tokens": 3439,
+   "output_tokens": 2627,
+   "thinking_tokens": 1781,
+   "retries": 3,
+   "latency_s": 7.18
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_242",
+   "input_tokens": 1976,
+   "output_tokens": 1170,
+   "thinking_tokens": 685,
+   "retries": 3,
+   "latency_s": 3.75
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_243",
+   "input_tokens": 1993,
+   "output_tokens": 1856,
+   "thinking_tokens": 1336,
+   "retries": 0,
+   "latency_s": 5.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_244",
+   "input_tokens": 2203,
+   "output_tokens": 1483,
+   "thinking_tokens": 866,
+   "retries": 0,
+   "latency_s": 4.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_245",
+   "input_tokens": 2817,
+   "output_tokens": 2740,
+   "thinking_tokens": 2086,
+   "retries": 0,
+   "latency_s": 7.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_246",
+   "input_tokens": 3544,
+   "output_tokens": 2243,
+   "thinking_tokens": 1387,
+   "retries": 0,
+   "latency_s": 6.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_247",
+   "input_tokens": 2327,
+   "output_tokens": 2242,
+   "thinking_tokens": 1629,
+   "retries": 0,
+   "latency_s": 6.02
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_249",
+   "input_tokens": 4175,
+   "output_tokens": 2072,
+   "thinking_tokens": 1184,
+   "retries": 0,
+   "latency_s": 5.86
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_250",
+   "input_tokens": 2170,
+   "output_tokens": 2285,
+   "thinking_tokens": 1626,
+   "retries": 0,
+   "latency_s": 6.18
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_251",
+   "input_tokens": 2250,
+   "output_tokens": 2536,
+   "thinking_tokens": 1710,
+   "retries": 0,
+   "latency_s": 6.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_253",
+   "input_tokens": 1772,
+   "output_tokens": 1995,
+   "thinking_tokens": 1483,
+   "retries": 0,
+   "latency_s": 5.41
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_254",
+   "input_tokens": 1854,
+   "output_tokens": 2120,
+   "thinking_tokens": 1623,
+   "retries": 0,
+   "latency_s": 5.88
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_255",
+   "input_tokens": 2326,
+   "output_tokens": 1709,
+   "thinking_tokens": 1250,
+   "retries": 0,
+   "latency_s": 4.78
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_256",
+   "input_tokens": 2269,
+   "output_tokens": 3021,
+   "thinking_tokens": 2274,
+   "retries": 0,
+   "latency_s": 7.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_257",
+   "input_tokens": 1967,
+   "output_tokens": 1636,
+   "thinking_tokens": 1112,
+   "retries": 0,
+   "latency_s": 4.7
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_258",
+   "input_tokens": 2318,
+   "output_tokens": 3304,
+   "thinking_tokens": 2461,
+   "retries": 0,
+   "latency_s": 8.08
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_260",
+   "input_tokens": 2002,
+   "output_tokens": 594,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.09
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_261",
+   "input_tokens": 2249,
+   "output_tokens": 2295,
+   "thinking_tokens": 1565,
+   "retries": 1,
+   "latency_s": 6.45
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_263",
+   "input_tokens": 1956,
+   "output_tokens": 2007,
+   "thinking_tokens": 1438,
+   "retries": 0,
+   "latency_s": 5.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_264",
+   "input_tokens": 2344,
+   "output_tokens": 2421,
+   "thinking_tokens": 1593,
+   "retries": 4,
+   "latency_s": 6.52
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_265",
+   "input_tokens": 2515,
+   "output_tokens": 3592,
+   "thinking_tokens": 2786,
+   "retries": 4,
+   "latency_s": 8.21
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_266",
+   "input_tokens": 2241,
+   "output_tokens": 2437,
+   "thinking_tokens": 1723,
+   "retries": 0,
+   "latency_s": 5.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_267",
+   "input_tokens": 1931,
+   "output_tokens": 1640,
+   "thinking_tokens": 1188,
+   "retries": 0,
+   "latency_s": 4.84
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_268",
+   "input_tokens": 3545,
+   "output_tokens": 2149,
+   "thinking_tokens": 1356,
+   "retries": 0,
+   "latency_s": 6.39
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_270",
+   "input_tokens": 2813,
+   "output_tokens": 2250,
+   "thinking_tokens": 1701,
+   "retries": 0,
+   "latency_s": 5.92
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_272",
+   "input_tokens": 1954,
+   "output_tokens": 1946,
+   "thinking_tokens": 1369,
+   "retries": 0,
+   "latency_s": 5.8
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_273",
+   "input_tokens": 2470,
+   "output_tokens": 2281,
+   "thinking_tokens": 1711,
+   "retries": 0,
+   "latency_s": 6.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_274",
+   "input_tokens": 2226,
+   "output_tokens": 2518,
+   "thinking_tokens": 1977,
+   "retries": 0,
+   "latency_s": 6.59
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_275",
+   "input_tokens": 1989,
+   "output_tokens": 3879,
+   "thinking_tokens": 3115,
+   "retries": 0,
+   "latency_s": 10.57
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_276",
+   "input_tokens": 1938,
+   "output_tokens": 479,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_277",
+   "input_tokens": 2237,
+   "output_tokens": 2124,
+   "thinking_tokens": 1556,
+   "retries": 0,
+   "latency_s": 5.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_281",
+   "input_tokens": 2090,
+   "output_tokens": 1588,
+   "thinking_tokens": 903,
+   "retries": 0,
+   "latency_s": 4.77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_282",
+   "input_tokens": 2818,
+   "output_tokens": 1943,
+   "thinking_tokens": 1339,
+   "retries": 0,
+   "latency_s": 5.19
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_283",
+   "input_tokens": 2283,
+   "output_tokens": 2625,
+   "thinking_tokens": 1907,
+   "retries": 0,
+   "latency_s": 6.97
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_285",
+   "input_tokens": 2367,
+   "output_tokens": 1941,
+   "thinking_tokens": 1407,
+   "retries": 0,
+   "latency_s": 4.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_287",
+   "input_tokens": 2318,
+   "output_tokens": 2690,
+   "thinking_tokens": 2032,
+   "retries": 0,
+   "latency_s": 7.13
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_288",
+   "input_tokens": 2395,
+   "output_tokens": 2806,
+   "thinking_tokens": 2245,
+   "retries": 0,
+   "latency_s": 6.61
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_289",
+   "input_tokens": 2770,
+   "output_tokens": 1925,
+   "thinking_tokens": 1411,
+   "retries": 3,
+   "latency_s": 5.32
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_290",
+   "input_tokens": 2126,
+   "output_tokens": 1879,
+   "thinking_tokens": 1260,
+   "retries": 2,
+   "latency_s": 4.8
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_291",
+   "input_tokens": 2621,
+   "output_tokens": 2460,
+   "thinking_tokens": 1909,
+   "retries": 0,
+   "latency_s": 6.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_293",
+   "input_tokens": 2666,
+   "output_tokens": 2165,
+   "thinking_tokens": 1363,
+   "retries": 0,
+   "latency_s": 6.03
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_294",
+   "input_tokens": 2276,
+   "output_tokens": 2125,
+   "thinking_tokens": 1455,
+   "retries": 0,
+   "latency_s": 5.72
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_295",
+   "input_tokens": 2385,
+   "output_tokens": 2091,
+   "thinking_tokens": 1558,
+   "retries": 1,
+   "latency_s": 5.56
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_296",
+   "input_tokens": 1919,
+   "output_tokens": 1425,
+   "thinking_tokens": 1071,
+   "retries": 0,
+   "latency_s": 4.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_297",
+   "input_tokens": 2811,
+   "output_tokens": 1419,
+   "thinking_tokens": 899,
+   "retries": 0,
+   "latency_s": 3.96
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_298",
+   "input_tokens": 2089,
+   "output_tokens": 3219,
+   "thinking_tokens": 2744,
+   "retries": 0,
+   "latency_s": 8.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_299",
+   "input_tokens": 1976,
+   "output_tokens": 1888,
+   "thinking_tokens": 1256,
+   "retries": 0,
+   "latency_s": 5.07
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_300",
+   "input_tokens": 2277,
+   "output_tokens": 2196,
+   "thinking_tokens": 1523,
+   "retries": 0,
+   "latency_s": 5.79
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_302",
+   "input_tokens": 2243,
+   "output_tokens": 3883,
+   "thinking_tokens": 3021,
+   "retries": 0,
+   "latency_s": 9.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_303",
+   "input_tokens": 2814,
+   "output_tokens": 1705,
+   "thinking_tokens": 1181,
+   "retries": 0,
+   "latency_s": 4.76
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_304",
+   "input_tokens": 2080,
+   "output_tokens": 1957,
+   "thinking_tokens": 1471,
+   "retries": 0,
+   "latency_s": 5.45
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_305",
+   "input_tokens": 3425,
+   "output_tokens": 1583,
+   "thinking_tokens": 718,
+   "retries": 0,
+   "latency_s": 4.7
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_306",
+   "input_tokens": 2238,
+   "output_tokens": 1800,
+   "thinking_tokens": 1237,
+   "retries": 0,
+   "latency_s": 4.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_307",
+   "input_tokens": 2365,
+   "output_tokens": 2739,
+   "thinking_tokens": 2171,
+   "retries": 0,
+   "latency_s": 7.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_308",
+   "input_tokens": 2328,
+   "output_tokens": 2190,
+   "thinking_tokens": 1546,
+   "retries": 1,
+   "latency_s": 5.69
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_309",
+   "input_tokens": 1880,
+   "output_tokens": 512,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_311",
+   "input_tokens": 1824,
+   "output_tokens": 430,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.32
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_312",
+   "input_tokens": 2068,
+   "output_tokens": 2011,
+   "thinking_tokens": 1401,
+   "retries": 0,
+   "latency_s": 5.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_313",
+   "input_tokens": 2561,
+   "output_tokens": 2040,
+   "thinking_tokens": 1292,
+   "retries": 0,
+   "latency_s": 5.46
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_314",
+   "input_tokens": 2295,
+   "output_tokens": 2121,
+   "thinking_tokens": 1545,
+   "retries": 0,
+   "latency_s": 5.35
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_315",
+   "input_tokens": 1793,
+   "output_tokens": 3143,
+   "thinking_tokens": 2583,
+   "retries": 0,
+   "latency_s": 8.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_316",
+   "input_tokens": 2323,
+   "output_tokens": 1557,
+   "thinking_tokens": 1016,
+   "retries": 0,
+   "latency_s": 4.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_317",
+   "input_tokens": 2271,
+   "output_tokens": 2174,
+   "thinking_tokens": 1533,
+   "retries": 0,
+   "latency_s": 6.59
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_318",
+   "input_tokens": 2128,
+   "output_tokens": 1802,
+   "thinking_tokens": 1167,
+   "retries": 0,
+   "latency_s": 5.11
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_319",
+   "input_tokens": 2592,
+   "output_tokens": 2778,
+   "thinking_tokens": 1945,
+   "retries": 0,
+   "latency_s": 7.27
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_320",
+   "input_tokens": 2609,
+   "output_tokens": 2970,
+   "thinking_tokens": 2129,
+   "retries": 0,
+   "latency_s": 7.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_322",
+   "input_tokens": 1944,
+   "output_tokens": 1880,
+   "thinking_tokens": 1315,
+   "retries": 0,
+   "latency_s": 4.77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_323",
+   "input_tokens": 1941,
+   "output_tokens": 523,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.36
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_325",
+   "input_tokens": 2254,
+   "output_tokens": 2489,
+   "thinking_tokens": 1991,
+   "retries": 0,
+   "latency_s": 6.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_326",
+   "input_tokens": 1895,
+   "output_tokens": 1457,
+   "thinking_tokens": 1015,
+   "retries": 0,
+   "latency_s": 4.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_327",
+   "input_tokens": 1841,
+   "output_tokens": 1560,
+   "thinking_tokens": 1089,
+   "retries": 0,
+   "latency_s": 4.63
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_328",
+   "input_tokens": 2612,
+   "output_tokens": 3246,
+   "thinking_tokens": 2304,
+   "retries": 0,
+   "latency_s": 7.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_329",
+   "input_tokens": 1908,
+   "output_tokens": 2931,
+   "thinking_tokens": 2535,
+   "retries": 0,
+   "latency_s": 7.49
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_330",
+   "input_tokens": 2342,
+   "output_tokens": 3061,
+   "thinking_tokens": 2309,
+   "retries": 0,
+   "latency_s": 7.86
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_331",
+   "input_tokens": 2244,
+   "output_tokens": 2160,
+   "thinking_tokens": 1456,
+   "retries": 0,
+   "latency_s": 6.06
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_332",
+   "input_tokens": 2281,
+   "output_tokens": 3166,
+   "thinking_tokens": 2399,
+   "retries": 0,
+   "latency_s": 8.18
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_333",
+   "input_tokens": 2300,
+   "output_tokens": 2585,
+   "thinking_tokens": 1873,
+   "retries": 0,
+   "latency_s": 7.3
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_334",
+   "input_tokens": 2352,
+   "output_tokens": 3416,
+   "thinking_tokens": 2707,
+   "retries": 0,
+   "latency_s": 8.26
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_335",
+   "input_tokens": 2353,
+   "output_tokens": 2252,
+   "thinking_tokens": 1758,
+   "retries": 0,
+   "latency_s": 5.61
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_336",
+   "input_tokens": 2288,
+   "output_tokens": 1877,
+   "thinking_tokens": 1312,
+   "retries": 0,
+   "latency_s": 4.82
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_337",
+   "input_tokens": 2199,
+   "output_tokens": 1554,
+   "thinking_tokens": 875,
+   "retries": 0,
+   "latency_s": 4.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_339",
+   "input_tokens": 2041,
+   "output_tokens": 2090,
+   "thinking_tokens": 1689,
+   "retries": 0,
+   "latency_s": 5.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_340",
+   "input_tokens": 2759,
+   "output_tokens": 2413,
+   "thinking_tokens": 2045,
+   "retries": 0,
+   "latency_s": 6.39
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_342",
+   "input_tokens": 2822,
+   "output_tokens": 1360,
+   "thinking_tokens": 875,
+   "retries": 0,
+   "latency_s": 4.01
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_343",
+   "input_tokens": 2501,
+   "output_tokens": 1873,
+   "thinking_tokens": 1462,
+   "retries": 0,
+   "latency_s": 5.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_346",
+   "input_tokens": 2569,
+   "output_tokens": 1920,
+   "thinking_tokens": 1335,
+   "retries": 2,
+   "latency_s": 5.72
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_347",
+   "input_tokens": 2137,
+   "output_tokens": 1921,
+   "thinking_tokens": 1278,
+   "retries": 0,
+   "latency_s": 5.2
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_348",
+   "input_tokens": 2050,
+   "output_tokens": 1958,
+   "thinking_tokens": 1412,
+   "retries": 2,
+   "latency_s": 5.48
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_349",
+   "input_tokens": 1998,
+   "output_tokens": 2766,
+   "thinking_tokens": 2254,
+   "retries": 2,
+   "latency_s": 7.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_350",
+   "input_tokens": 2175,
+   "output_tokens": 1999,
+   "thinking_tokens": 1448,
+   "retries": 2,
+   "latency_s": 5.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_351",
+   "input_tokens": 2350,
+   "output_tokens": 565,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_352",
+   "input_tokens": 2542,
+   "output_tokens": 4142,
+   "thinking_tokens": 3385,
+   "retries": 2,
+   "latency_s": 11.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_353",
+   "input_tokens": 2316,
+   "output_tokens": 3365,
+   "thinking_tokens": 2528,
+   "retries": 2,
+   "latency_s": 8.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_354",
+   "input_tokens": 2217,
+   "output_tokens": 2092,
+   "thinking_tokens": 1575,
+   "retries": 0,
+   "latency_s": 5.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_355",
+   "input_tokens": 2437,
+   "output_tokens": 2574,
+   "thinking_tokens": 1879,
+   "retries": 0,
+   "latency_s": 6.73
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_358",
+   "input_tokens": 1941,
+   "output_tokens": 601,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.49
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_359",
+   "input_tokens": 2316,
+   "output_tokens": 2040,
+   "thinking_tokens": 1347,
+   "retries": 0,
+   "latency_s": 5.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_360",
+   "input_tokens": 1863,
+   "output_tokens": 1543,
+   "thinking_tokens": 994,
+   "retries": 0,
+   "latency_s": 4.8
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_361",
+   "input_tokens": 1897,
+   "output_tokens": 631,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.2
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_362",
+   "input_tokens": 2355,
+   "output_tokens": 1790,
+   "thinking_tokens": 1285,
+   "retries": 0,
+   "latency_s": 6.38
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_364",
+   "input_tokens": 2443,
+   "output_tokens": 2245,
+   "thinking_tokens": 1708,
+   "retries": 0,
+   "latency_s": 5.74
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_365",
+   "input_tokens": 2122,
+   "output_tokens": 2046,
+   "thinking_tokens": 1375,
+   "retries": 0,
+   "latency_s": 5.45
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_366",
+   "input_tokens": 2130,
+   "output_tokens": 2487,
+   "thinking_tokens": 1994,
+   "retries": 0,
+   "latency_s": 6.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_367",
+   "input_tokens": 2105,
+   "output_tokens": 1807,
+   "thinking_tokens": 1058,
+   "retries": 0,
+   "latency_s": 4.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_370",
+   "input_tokens": 2087,
+   "output_tokens": 2098,
+   "thinking_tokens": 1502,
+   "retries": 0,
+   "latency_s": 5.84
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_371",
+   "input_tokens": 2311,
+   "output_tokens": 2689,
+   "thinking_tokens": 1992,
+   "retries": 0,
+   "latency_s": 7.26
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_372",
+   "input_tokens": 2383,
+   "output_tokens": 1989,
+   "thinking_tokens": 1453,
+   "retries": 0,
+   "latency_s": 5.05
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_374",
+   "input_tokens": 2703,
+   "output_tokens": 2870,
+   "thinking_tokens": 2223,
+   "retries": 0,
+   "latency_s": 8.39
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_375",
+   "input_tokens": 2327,
+   "output_tokens": 2477,
+   "thinking_tokens": 1710,
+   "retries": 0,
+   "latency_s": 6.71
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_376",
+   "input_tokens": 3532,
+   "output_tokens": 864,
+   "thinking_tokens": 0,
+   "retries": 4,
+   "latency_s": 2.9
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_377",
+   "input_tokens": 2319,
+   "output_tokens": 2182,
+   "thinking_tokens": 1265,
+   "retries": 4,
+   "latency_s": 6.13
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_378",
+   "input_tokens": 2212,
+   "output_tokens": 1908,
+   "thinking_tokens": 1255,
+   "retries": 0,
+   "latency_s": 5.07
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "plan",
+   "case_id": "case_379",
+   "input_tokens": 3503,
+   "output_tokens": 1724,
+   "thinking_tokens": 971,
+   "retries": 0,
+   "latency_s": 5.94
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_380",
+   "input_tokens": 2045,
+   "output_tokens": 2407,
+   "thinking_tokens": 1847,
+   "retries": 2,
+   "latency_s": 6.8
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "plan",
+   "case_id": "case_382",
+   "input_tokens": 2051,
+   "output_tokens": 555,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_383",
+   "input_tokens": 2316,
+   "output_tokens": 1835,
+   "thinking_tokens": 1090,
+   "retries": 2,
+   "latency_s": 5.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_384",
+   "input_tokens": 2295,
+   "output_tokens": 2302,
+   "thinking_tokens": 1766,
+   "retries": 1,
+   "latency_s": 6.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_385",
+   "input_tokens": 2103,
+   "output_tokens": 2516,
+   "thinking_tokens": 2071,
+   "retries": 1,
+   "latency_s": 6.88
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_386",
+   "input_tokens": 2309,
+   "output_tokens": 1751,
+   "thinking_tokens": 1012,
+   "retries": 0,
+   "latency_s": 5.38
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_387",
+   "input_tokens": 2324,
+   "output_tokens": 1901,
+   "thinking_tokens": 1367,
+   "retries": 0,
+   "latency_s": 5.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_388",
+   "input_tokens": 3463,
+   "output_tokens": 2955,
+   "thinking_tokens": 2167,
+   "retries": 0,
+   "latency_s": 7.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_389",
+   "input_tokens": 1924,
+   "output_tokens": 510,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_390",
+   "input_tokens": 1832,
+   "output_tokens": 2234,
+   "thinking_tokens": 1737,
+   "retries": 0,
+   "latency_s": 6.58
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_391",
+   "input_tokens": 3459,
+   "output_tokens": 2286,
+   "thinking_tokens": 1375,
+   "retries": 0,
+   "latency_s": 6.25
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_392",
+   "input_tokens": 2350,
+   "output_tokens": 2708,
+   "thinking_tokens": 1903,
+   "retries": 0,
+   "latency_s": 7.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_393",
+   "input_tokens": 2172,
+   "output_tokens": 2360,
+   "thinking_tokens": 1723,
+   "retries": 0,
+   "latency_s": 6.46
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_394",
+   "input_tokens": 4097,
+   "output_tokens": 1618,
+   "thinking_tokens": 795,
+   "retries": 0,
+   "latency_s": 4.62
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_395",
+   "input_tokens": 1910,
+   "output_tokens": 1595,
+   "thinking_tokens": 1177,
+   "retries": 0,
+   "latency_s": 4.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_396",
+   "input_tokens": 2227,
+   "output_tokens": 2751,
+   "thinking_tokens": 1989,
+   "retries": 0,
+   "latency_s": 6.96
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_397",
+   "input_tokens": 3535,
+   "output_tokens": 2406,
+   "thinking_tokens": 1546,
+   "retries": 1,
+   "latency_s": 6.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_398",
+   "input_tokens": 2115,
+   "output_tokens": 2084,
+   "thinking_tokens": 1465,
+   "retries": 0,
+   "latency_s": 5.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_399",
+   "input_tokens": 2343,
+   "output_tokens": 2403,
+   "thinking_tokens": 1730,
+   "retries": 0,
+   "latency_s": 6.37
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_400",
+   "input_tokens": 2059,
+   "output_tokens": 2330,
+   "thinking_tokens": 1762,
+   "retries": 2,
+   "latency_s": 6.42
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_401",
+   "input_tokens": 2279,
+   "output_tokens": 2085,
+   "thinking_tokens": 1259,
+   "retries": 2,
+   "latency_s": 5.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_402",
+   "input_tokens": 2596,
+   "output_tokens": 2669,
+   "thinking_tokens": 1896,
+   "retries": 0,
+   "latency_s": 6.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_404",
+   "input_tokens": 2591,
+   "output_tokens": 3056,
+   "thinking_tokens": 2148,
+   "retries": 0,
+   "latency_s": 7.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_406",
+   "input_tokens": 2029,
+   "output_tokens": 3339,
+   "thinking_tokens": 2872,
+   "retries": 0,
+   "latency_s": 8.33
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_407",
+   "input_tokens": 2125,
+   "output_tokens": 1617,
+   "thinking_tokens": 1233,
+   "retries": 1,
+   "latency_s": 5.0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_408",
+   "input_tokens": 1882,
+   "output_tokens": 2217,
+   "thinking_tokens": 1755,
+   "retries": 0,
+   "latency_s": 5.73
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_409",
+   "input_tokens": 3466,
+   "output_tokens": 2329,
+   "thinking_tokens": 1550,
+   "retries": 0,
+   "latency_s": 11.34
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_411",
+   "input_tokens": 2170,
+   "output_tokens": 1655,
+   "thinking_tokens": 987,
+   "retries": 0,
+   "latency_s": 4.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_412",
+   "input_tokens": 2485,
+   "output_tokens": 2569,
+   "thinking_tokens": 1768,
+   "retries": 0,
+   "latency_s": 6.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_413",
+   "input_tokens": 2331,
+   "output_tokens": 2456,
+   "thinking_tokens": 2053,
+   "retries": 0,
+   "latency_s": 6.7
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_414",
+   "input_tokens": 2447,
+   "output_tokens": 2835,
+   "thinking_tokens": 2037,
+   "retries": 0,
+   "latency_s": 7.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_415",
+   "input_tokens": 2192,
+   "output_tokens": 2485,
+   "thinking_tokens": 1665,
+   "retries": 0,
+   "latency_s": 6.45
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_416",
+   "input_tokens": 2309,
+   "output_tokens": 3082,
+   "thinking_tokens": 2343,
+   "retries": 0,
+   "latency_s": 7.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_417",
+   "input_tokens": 1911,
+   "output_tokens": 1641,
+   "thinking_tokens": 1138,
+   "retries": 0,
+   "latency_s": 4.66
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_418",
+   "input_tokens": 1837,
+   "output_tokens": 2339,
+   "thinking_tokens": 1671,
+   "retries": 0,
+   "latency_s": 6.26
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_419",
+   "input_tokens": 2241,
+   "output_tokens": 2602,
+   "thinking_tokens": 1832,
+   "retries": 0,
+   "latency_s": 6.52
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_421",
+   "input_tokens": 1851,
+   "output_tokens": 2506,
+   "thinking_tokens": 1896,
+   "retries": 0,
+   "latency_s": 6.62
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_422",
+   "input_tokens": 1796,
+   "output_tokens": 2191,
+   "thinking_tokens": 1751,
+   "retries": 0,
+   "latency_s": 5.71
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_423",
+   "input_tokens": 2084,
+   "output_tokens": 2052,
+   "thinking_tokens": 1415,
+   "retries": 0,
+   "latency_s": 5.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_424",
+   "input_tokens": 2146,
+   "output_tokens": 691,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.66
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_425",
+   "input_tokens": 2295,
+   "output_tokens": 608,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.48
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_426",
+   "input_tokens": 2583,
+   "output_tokens": 3339,
+   "thinking_tokens": 2558,
+   "retries": 0,
+   "latency_s": 8.36
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_427",
+   "input_tokens": 2201,
+   "output_tokens": 2360,
+   "thinking_tokens": 1791,
+   "retries": 0,
+   "latency_s": 6.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_429",
+   "input_tokens": 2059,
+   "output_tokens": 2104,
+   "thinking_tokens": 1573,
+   "retries": 0,
+   "latency_s": 5.82
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_430",
+   "input_tokens": 2230,
+   "output_tokens": 2430,
+   "thinking_tokens": 1918,
+   "retries": 0,
+   "latency_s": 6.6
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_431",
+   "input_tokens": 2007,
+   "output_tokens": 1573,
+   "thinking_tokens": 1059,
+   "retries": 0,
+   "latency_s": 4.56
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_432",
+   "input_tokens": 2112,
+   "output_tokens": 2401,
+   "thinking_tokens": 1886,
+   "retries": 0,
+   "latency_s": 6.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_433",
+   "input_tokens": 2315,
+   "output_tokens": 3897,
+   "thinking_tokens": 3258,
+   "retries": 0,
+   "latency_s": 10.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_434",
+   "input_tokens": 2098,
+   "output_tokens": 1703,
+   "thinking_tokens": 1172,
+   "retries": 0,
+   "latency_s": 4.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_435",
+   "input_tokens": 3480,
+   "output_tokens": 2458,
+   "thinking_tokens": 1598,
+   "retries": 0,
+   "latency_s": 6.52
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_436",
+   "input_tokens": 2084,
+   "output_tokens": 2269,
+   "thinking_tokens": 1697,
+   "retries": 0,
+   "latency_s": 6.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_437",
+   "input_tokens": 2308,
+   "output_tokens": 3044,
+   "thinking_tokens": 2149,
+   "retries": 0,
+   "latency_s": 8.07
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_438",
+   "input_tokens": 2110,
+   "output_tokens": 2036,
+   "thinking_tokens": 1427,
+   "retries": 0,
+   "latency_s": 5.41
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_440",
+   "input_tokens": 2459,
+   "output_tokens": 2119,
+   "thinking_tokens": 1840,
+   "retries": 0,
+   "latency_s": 6.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_441",
+   "input_tokens": 2211,
+   "output_tokens": 2435,
+   "thinking_tokens": 1699,
+   "retries": 0,
+   "latency_s": 6.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_442",
+   "input_tokens": 2664,
+   "output_tokens": 2544,
+   "thinking_tokens": 1853,
+   "retries": 1,
+   "latency_s": 6.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_443",
+   "input_tokens": 2092,
+   "output_tokens": 3232,
+   "thinking_tokens": 2828,
+   "retries": 0,
+   "latency_s": 7.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_444",
+   "input_tokens": 2254,
+   "output_tokens": 3225,
+   "thinking_tokens": 2527,
+   "retries": 0,
+   "latency_s": 7.21
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_446",
+   "input_tokens": 2510,
+   "output_tokens": 2889,
+   "thinking_tokens": 2016,
+   "retries": 0,
+   "latency_s": 8.15
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_447",
+   "input_tokens": 2379,
+   "output_tokens": 2166,
+   "thinking_tokens": 1669,
+   "retries": 0,
+   "latency_s": 5.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_448",
+   "input_tokens": 2226,
+   "output_tokens": 2640,
+   "thinking_tokens": 2080,
+   "retries": 0,
+   "latency_s": 6.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_449",
+   "input_tokens": 2457,
+   "output_tokens": 2465,
+   "thinking_tokens": 1635,
+   "retries": 0,
+   "latency_s": 6.27
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_450",
+   "input_tokens": 2776,
+   "output_tokens": 2031,
+   "thinking_tokens": 1475,
+   "retries": 0,
+   "latency_s": 5.2
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_451",
+   "input_tokens": 2129,
+   "output_tokens": 1792,
+   "thinking_tokens": 1273,
+   "retries": 0,
+   "latency_s": 5.09
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_452",
+   "input_tokens": 2010,
+   "output_tokens": 1135,
+   "thinking_tokens": 641,
+   "retries": 0,
+   "latency_s": 3.68
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_453",
+   "input_tokens": 1877,
+   "output_tokens": 2273,
+   "thinking_tokens": 1835,
+   "retries": 0,
+   "latency_s": 6.17
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_454",
+   "input_tokens": 3355,
+   "output_tokens": 864,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.99
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_455",
+   "input_tokens": 3427,
+   "output_tokens": 2612,
+   "thinking_tokens": 1810,
+   "retries": 0,
+   "latency_s": 7.26
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_456",
+   "input_tokens": 3545,
+   "output_tokens": 2488,
+   "thinking_tokens": 1627,
+   "retries": 0,
+   "latency_s": 6.43
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_457",
+   "input_tokens": 2735,
+   "output_tokens": 3222,
+   "thinking_tokens": 2691,
+   "retries": 0,
+   "latency_s": 8.13
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_458",
+   "input_tokens": 2395,
+   "output_tokens": 2587,
+   "thinking_tokens": 1778,
+   "retries": 0,
+   "latency_s": 6.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_459",
+   "input_tokens": 2561,
+   "output_tokens": 2824,
+   "thinking_tokens": 2363,
+   "retries": 0,
+   "latency_s": 7.6
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_460",
+   "input_tokens": 2996,
+   "output_tokens": 1713,
+   "thinking_tokens": 1199,
+   "retries": 0,
+   "latency_s": 4.77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_461",
+   "input_tokens": 1873,
+   "output_tokens": 647,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.26
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_462",
+   "input_tokens": 2143,
+   "output_tokens": 2154,
+   "thinking_tokens": 1520,
+   "retries": 0,
+   "latency_s": 5.65
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_463",
+   "input_tokens": 2256,
+   "output_tokens": 2812,
+   "thinking_tokens": 2101,
+   "retries": 1,
+   "latency_s": 7.01
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_464",
+   "input_tokens": 2425,
+   "output_tokens": 1719,
+   "thinking_tokens": 1193,
+   "retries": 0,
+   "latency_s": 4.75
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_465",
+   "input_tokens": 2594,
+   "output_tokens": 2433,
+   "thinking_tokens": 1674,
+   "retries": 0,
+   "latency_s": 6.71
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_466",
+   "input_tokens": 1936,
+   "output_tokens": 1451,
+   "thinking_tokens": 979,
+   "retries": 0,
+   "latency_s": 4.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_467",
+   "input_tokens": 2103,
+   "output_tokens": 577,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_468",
+   "input_tokens": 2157,
+   "output_tokens": 2205,
+   "thinking_tokens": 1567,
+   "retries": 0,
+   "latency_s": 5.95
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_469",
+   "input_tokens": 2206,
+   "output_tokens": 2090,
+   "thinking_tokens": 1563,
+   "retries": 0,
+   "latency_s": 5.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_470",
+   "input_tokens": 2633,
+   "output_tokens": 1681,
+   "thinking_tokens": 1295,
+   "retries": 0,
+   "latency_s": 4.71
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_471",
+   "input_tokens": 2777,
+   "output_tokens": 2351,
+   "thinking_tokens": 1547,
+   "retries": 0,
+   "latency_s": 6.04
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_472",
+   "input_tokens": 2392,
+   "output_tokens": 2908,
+   "thinking_tokens": 2210,
+   "retries": 0,
+   "latency_s": 7.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_473",
+   "input_tokens": 2080,
+   "output_tokens": 2387,
+   "thinking_tokens": 2025,
+   "retries": 2,
+   "latency_s": 7.05
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_474",
+   "input_tokens": 2360,
+   "output_tokens": 2572,
+   "thinking_tokens": 1810,
+   "retries": 0,
+   "latency_s": 6.74
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_477",
+   "input_tokens": 2375,
+   "output_tokens": 2386,
+   "thinking_tokens": 1818,
+   "retries": 2,
+   "latency_s": 6.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_479",
+   "input_tokens": 2272,
+   "output_tokens": 2411,
+   "thinking_tokens": 1706,
+   "retries": 2,
+   "latency_s": 5.74
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_480",
+   "input_tokens": 2033,
+   "output_tokens": 2153,
+   "thinking_tokens": 1590,
+   "retries": 2,
+   "latency_s": 6.2
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_481",
+   "input_tokens": 1942,
+   "output_tokens": 625,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_482",
+   "input_tokens": 2102,
+   "output_tokens": 2560,
+   "thinking_tokens": 1856,
+   "retries": 0,
+   "latency_s": 7.01
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_483",
+   "input_tokens": 2201,
+   "output_tokens": 1719,
+   "thinking_tokens": 1128,
+   "retries": 0,
+   "latency_s": 4.72
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_484",
+   "input_tokens": 2093,
+   "output_tokens": 1871,
+   "thinking_tokens": 1324,
+   "retries": 0,
+   "latency_s": 4.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_485",
+   "input_tokens": 2197,
+   "output_tokens": 623,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.83
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_486",
+   "input_tokens": 2175,
+   "output_tokens": 2181,
+   "thinking_tokens": 1531,
+   "retries": 0,
+   "latency_s": 5.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_487",
+   "input_tokens": 1838,
+   "output_tokens": 2060,
+   "thinking_tokens": 1593,
+   "retries": 0,
+   "latency_s": 5.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_488",
+   "input_tokens": 2164,
+   "output_tokens": 2779,
+   "thinking_tokens": 1995,
+   "retries": 0,
+   "latency_s": 7.18
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_490",
+   "input_tokens": 2469,
+   "output_tokens": 2829,
+   "thinking_tokens": 1920,
+   "retries": 0,
+   "latency_s": 6.97
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_491",
+   "input_tokens": 2373,
+   "output_tokens": 1402,
+   "thinking_tokens": 870,
+   "retries": 0,
+   "latency_s": 3.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_492",
+   "input_tokens": 2171,
+   "output_tokens": 2475,
+   "thinking_tokens": 1919,
+   "retries": 0,
+   "latency_s": 6.79
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_494",
+   "input_tokens": 2348,
+   "output_tokens": 3237,
+   "thinking_tokens": 2549,
+   "retries": 0,
+   "latency_s": 7.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_495",
+   "input_tokens": 2295,
+   "output_tokens": 2084,
+   "thinking_tokens": 1283,
+   "retries": 0,
+   "latency_s": 5.43
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_497",
+   "input_tokens": 1882,
+   "output_tokens": 536,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_498",
+   "input_tokens": 1814,
+   "output_tokens": 578,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.22
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_499",
+   "input_tokens": 2088,
+   "output_tokens": 2073,
+   "thinking_tokens": 1456,
+   "retries": 0,
+   "latency_s": 5.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_500",
+   "input_tokens": 2331,
+   "output_tokens": 2170,
+   "thinking_tokens": 1345,
+   "retries": 0,
+   "latency_s": 6.08
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_501",
+   "input_tokens": 2170,
+   "output_tokens": 1913,
+   "thinking_tokens": 1255,
+   "retries": 0,
+   "latency_s": 5.02
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_502",
+   "input_tokens": 2286,
+   "output_tokens": 1561,
+   "thinking_tokens": 969,
+   "retries": 0,
+   "latency_s": 4.45
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_503",
+   "input_tokens": 2212,
+   "output_tokens": 2410,
+   "thinking_tokens": 1833,
+   "retries": 0,
+   "latency_s": 5.62
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_505",
+   "input_tokens": 2254,
+   "output_tokens": 2606,
+   "thinking_tokens": 1984,
+   "retries": 0,
+   "latency_s": 6.82
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_507",
+   "input_tokens": 1871,
+   "output_tokens": 1975,
+   "thinking_tokens": 1567,
+   "retries": 0,
+   "latency_s": 5.13
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_510",
+   "input_tokens": 1865,
+   "output_tokens": 551,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.74
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_512",
+   "input_tokens": 2305,
+   "output_tokens": 2767,
+   "thinking_tokens": 2049,
+   "retries": 0,
+   "latency_s": 7.22
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_513",
+   "input_tokens": 2578,
+   "output_tokens": 2036,
+   "thinking_tokens": 1439,
+   "retries": 0,
+   "latency_s": 5.17
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_514",
+   "input_tokens": 2098,
+   "output_tokens": 2135,
+   "thinking_tokens": 1599,
+   "retries": 0,
+   "latency_s": 5.79
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_515",
+   "input_tokens": 2298,
+   "output_tokens": 792,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.61
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_516",
+   "input_tokens": 2011,
+   "output_tokens": 1699,
+   "thinking_tokens": 1217,
+   "retries": 0,
+   "latency_s": 5.07
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_517",
+   "input_tokens": 2551,
+   "output_tokens": 2115,
+   "thinking_tokens": 1535,
+   "retries": 2,
+   "latency_s": 5.34
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_518",
+   "input_tokens": 2619,
+   "output_tokens": 2464,
+   "thinking_tokens": 1904,
+   "retries": 0,
+   "latency_s": 6.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_519",
+   "input_tokens": 2328,
+   "output_tokens": 1623,
+   "thinking_tokens": 1057,
+   "retries": 2,
+   "latency_s": 4.61
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_520",
+   "input_tokens": 2359,
+   "output_tokens": 554,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.38
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_521",
+   "input_tokens": 1967,
+   "output_tokens": 2462,
+   "thinking_tokens": 1845,
+   "retries": 2,
+   "latency_s": 6.53
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_522",
+   "input_tokens": 1826,
+   "output_tokens": 1948,
+   "thinking_tokens": 1494,
+   "retries": 0,
+   "latency_s": 4.77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_523",
+   "input_tokens": 2317,
+   "output_tokens": 2673,
+   "thinking_tokens": 1824,
+   "retries": 0,
+   "latency_s": 7.03
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_525",
+   "input_tokens": 2042,
+   "output_tokens": 2919,
+   "thinking_tokens": 2455,
+   "retries": 0,
+   "latency_s": 7.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_526",
+   "input_tokens": 2246,
+   "output_tokens": 3337,
+   "thinking_tokens": 2601,
+   "retries": 0,
+   "latency_s": 8.37
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_528",
+   "input_tokens": 2253,
+   "output_tokens": 3080,
+   "thinking_tokens": 2387,
+   "retries": 0,
+   "latency_s": 8.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_529",
+   "input_tokens": 2253,
+   "output_tokens": 2967,
+   "thinking_tokens": 2252,
+   "retries": 0,
+   "latency_s": 7.16
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_531",
+   "input_tokens": 2229,
+   "output_tokens": 1971,
+   "thinking_tokens": 1209,
+   "retries": 0,
+   "latency_s": 5.74
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_532",
+   "input_tokens": 1965,
+   "output_tokens": 1805,
+   "thinking_tokens": 1377,
+   "retries": 0,
+   "latency_s": 5.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_533",
+   "input_tokens": 2606,
+   "output_tokens": 1729,
+   "thinking_tokens": 856,
+   "retries": 0,
+   "latency_s": 4.89
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_534",
+   "input_tokens": 2261,
+   "output_tokens": 2054,
+   "thinking_tokens": 1549,
+   "retries": 0,
+   "latency_s": 5.25
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_535",
+   "input_tokens": 1796,
+   "output_tokens": 2406,
+   "thinking_tokens": 2018,
+   "retries": 0,
+   "latency_s": 6.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_536",
+   "input_tokens": 3447,
+   "output_tokens": 1945,
+   "thinking_tokens": 1167,
+   "retries": 0,
+   "latency_s": 5.55
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_537",
+   "input_tokens": 2245,
+   "output_tokens": 3158,
+   "thinking_tokens": 2483,
+   "retries": 0,
+   "latency_s": 7.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_538",
+   "input_tokens": 2825,
+   "output_tokens": 2037,
+   "thinking_tokens": 1621,
+   "retries": 0,
+   "latency_s": 5.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_539",
+   "input_tokens": 2168,
+   "output_tokens": 1812,
+   "thinking_tokens": 1119,
+   "retries": 0,
+   "latency_s": 4.96
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_541",
+   "input_tokens": 2417,
+   "output_tokens": 750,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.61
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_542",
+   "input_tokens": 1950,
+   "output_tokens": 544,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_543",
+   "input_tokens": 2386,
+   "output_tokens": 2549,
+   "thinking_tokens": 2049,
+   "retries": 0,
+   "latency_s": 6.29
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_544",
+   "input_tokens": 2093,
+   "output_tokens": 2231,
+   "thinking_tokens": 1648,
+   "retries": 0,
+   "latency_s": 5.78
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_545",
+   "input_tokens": 1833,
+   "output_tokens": 448,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.75
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_546",
+   "input_tokens": 2363,
+   "output_tokens": 3067,
+   "thinking_tokens": 2411,
+   "retries": 0,
+   "latency_s": 7.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_547",
+   "input_tokens": 2989,
+   "output_tokens": 1785,
+   "thinking_tokens": 1263,
+   "retries": 0,
+   "latency_s": 4.9
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_548",
+   "input_tokens": 1874,
+   "output_tokens": 560,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_550",
+   "input_tokens": 2299,
+   "output_tokens": 2302,
+   "thinking_tokens": 1572,
+   "retries": 0,
+   "latency_s": 6.02
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_551",
+   "input_tokens": 1973,
+   "output_tokens": 2529,
+   "thinking_tokens": 1892,
+   "retries": 0,
+   "latency_s": 6.05
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_552",
+   "input_tokens": 2273,
+   "output_tokens": 2495,
+   "thinking_tokens": 1782,
+   "retries": 0,
+   "latency_s": 6.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_553",
+   "input_tokens": 1900,
+   "output_tokens": 611,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_554",
+   "input_tokens": 1875,
+   "output_tokens": 519,
+   "thinking_tokens": 0,
+   "retries": 2,
+   "latency_s": 2.37
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_555",
+   "input_tokens": 1841,
+   "output_tokens": 2797,
+   "thinking_tokens": 2262,
+   "retries": 2,
+   "latency_s": 6.38
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_556",
+   "input_tokens": 2359,
+   "output_tokens": 3659,
+   "thinking_tokens": 2895,
+   "retries": 0,
+   "latency_s": 8.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_557",
+   "input_tokens": 2224,
+   "output_tokens": 2226,
+   "thinking_tokens": 1590,
+   "retries": 0,
+   "latency_s": 5.98
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_559",
+   "input_tokens": 1946,
+   "output_tokens": 2280,
+   "thinking_tokens": 1810,
+   "retries": 0,
+   "latency_s": 6.28
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_561",
+   "input_tokens": 2239,
+   "output_tokens": 864,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_562",
+   "input_tokens": 1880,
+   "output_tokens": 588,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.05
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_565",
+   "input_tokens": 2421,
+   "output_tokens": 2090,
+   "thinking_tokens": 1464,
+   "retries": 0,
+   "latency_s": 5.56
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_567",
+   "input_tokens": 2080,
+   "output_tokens": 621,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.21
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_568",
+   "input_tokens": 1856,
+   "output_tokens": 3376,
+   "thinking_tokens": 2733,
+   "retries": 0,
+   "latency_s": 9.27
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_569",
+   "input_tokens": 1945,
+   "output_tokens": 2176,
+   "thinking_tokens": 1709,
+   "retries": 0,
+   "latency_s": 5.92
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_570",
+   "input_tokens": 2593,
+   "output_tokens": 2661,
+   "thinking_tokens": 2013,
+   "retries": 0,
+   "latency_s": 6.99
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_571",
+   "input_tokens": 2129,
+   "output_tokens": 2217,
+   "thinking_tokens": 1527,
+   "retries": 0,
+   "latency_s": 6.03
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_572",
+   "input_tokens": 1952,
+   "output_tokens": 1643,
+   "thinking_tokens": 1188,
+   "retries": 0,
+   "latency_s": 4.49
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_573",
+   "input_tokens": 2237,
+   "output_tokens": 2465,
+   "thinking_tokens": 1910,
+   "retries": 0,
+   "latency_s": 6.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_574",
+   "input_tokens": 2349,
+   "output_tokens": 617,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.35
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_575",
+   "input_tokens": 2519,
+   "output_tokens": 2871,
+   "thinking_tokens": 2130,
+   "retries": 0,
+   "latency_s": 7.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_576",
+   "input_tokens": 2040,
+   "output_tokens": 1875,
+   "thinking_tokens": 1375,
+   "retries": 0,
+   "latency_s": 4.88
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_577",
+   "input_tokens": 2039,
+   "output_tokens": 2070,
+   "thinking_tokens": 1761,
+   "retries": 0,
+   "latency_s": 5.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_578",
+   "input_tokens": 2069,
+   "output_tokens": 640,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.34
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_579",
+   "input_tokens": 3415,
+   "output_tokens": 2571,
+   "thinking_tokens": 1781,
+   "retries": 0,
+   "latency_s": 6.44
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_580",
+   "input_tokens": 1849,
+   "output_tokens": 1252,
+   "thinking_tokens": 879,
+   "retries": 0,
+   "latency_s": 3.85
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_581",
+   "input_tokens": 1938,
+   "output_tokens": 1929,
+   "thinking_tokens": 1385,
+   "retries": 0,
+   "latency_s": 5.11
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_582",
+   "input_tokens": 2260,
+   "output_tokens": 1907,
+   "thinking_tokens": 1404,
+   "retries": 0,
+   "latency_s": 5.44
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_584",
+   "input_tokens": 2254,
+   "output_tokens": 3309,
+   "thinking_tokens": 2591,
+   "retries": 0,
+   "latency_s": 8.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_585",
+   "input_tokens": 2262,
+   "output_tokens": 2596,
+   "thinking_tokens": 1836,
+   "retries": 0,
+   "latency_s": 6.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_586",
+   "input_tokens": 2418,
+   "output_tokens": 1921,
+   "thinking_tokens": 1413,
+   "retries": 0,
+   "latency_s": 5.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_587",
+   "input_tokens": 2220,
+   "output_tokens": 2097,
+   "thinking_tokens": 1561,
+   "retries": 0,
+   "latency_s": 5.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_588",
+   "input_tokens": 3404,
+   "output_tokens": 2888,
+   "thinking_tokens": 1994,
+   "retries": 0,
+   "latency_s": 7.39
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_589",
+   "input_tokens": 2217,
+   "output_tokens": 2120,
+   "thinking_tokens": 1740,
+   "retries": 0,
+   "latency_s": 5.81
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_590",
+   "input_tokens": 1863,
+   "output_tokens": 555,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.22
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_591",
+   "input_tokens": 2381,
+   "output_tokens": 2456,
+   "thinking_tokens": 1971,
+   "retries": 0,
+   "latency_s": 6.73
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_592",
+   "input_tokens": 2469,
+   "output_tokens": 7155,
+   "thinking_tokens": 6255,
+   "retries": 0,
+   "latency_s": 17.58
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_593",
+   "input_tokens": 2392,
+   "output_tokens": 2500,
+   "thinking_tokens": 1951,
+   "retries": 0,
+   "latency_s": 6.33
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_595",
+   "input_tokens": 2003,
+   "output_tokens": 1712,
+   "thinking_tokens": 1241,
+   "retries": 0,
+   "latency_s": 5.14
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_596",
+   "input_tokens": 2414,
+   "output_tokens": 3335,
+   "thinking_tokens": 2418,
+   "retries": 0,
+   "latency_s": 7.67
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_597",
+   "input_tokens": 1897,
+   "output_tokens": 581,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.4
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_598",
+   "input_tokens": 2703,
+   "output_tokens": 4428,
+   "thinking_tokens": 3529,
+   "retries": 0,
+   "latency_s": 12.51
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_599",
+   "input_tokens": 1908,
+   "output_tokens": 1281,
+   "thinking_tokens": 815,
+   "retries": 0,
+   "latency_s": 3.62
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_600",
+   "input_tokens": 2623,
+   "output_tokens": 2779,
+   "thinking_tokens": 2030,
+   "retries": 0,
+   "latency_s": 7.23
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_601",
+   "input_tokens": 2305,
+   "output_tokens": 2746,
+   "thinking_tokens": 2008,
+   "retries": 0,
+   "latency_s": 7.07
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_602",
+   "input_tokens": 2369,
+   "output_tokens": 1901,
+   "thinking_tokens": 1438,
+   "retries": 0,
+   "latency_s": 5.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_603",
+   "input_tokens": 2355,
+   "output_tokens": 1698,
+   "thinking_tokens": 1119,
+   "retries": 0,
+   "latency_s": 4.57
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_604",
+   "input_tokens": 1902,
+   "output_tokens": 1981,
+   "thinking_tokens": 1440,
+   "retries": 0,
+   "latency_s": 5.63
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_605",
+   "input_tokens": 2234,
+   "output_tokens": 2568,
+   "thinking_tokens": 1920,
+   "retries": 0,
+   "latency_s": 6.7
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_606",
+   "input_tokens": 2401,
+   "output_tokens": 2051,
+   "thinking_tokens": 1461,
+   "retries": 0,
+   "latency_s": 5.79
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_607",
+   "input_tokens": 2271,
+   "output_tokens": 2578,
+   "thinking_tokens": 1967,
+   "retries": 0,
+   "latency_s": 6.87
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_608",
+   "input_tokens": 2867,
+   "output_tokens": 2018,
+   "thinking_tokens": 1445,
+   "retries": 0,
+   "latency_s": 5.54
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_609",
+   "input_tokens": 1855,
+   "output_tokens": 2256,
+   "thinking_tokens": 1687,
+   "retries": 0,
+   "latency_s": 6.29
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_610",
+   "input_tokens": 2083,
+   "output_tokens": 1626,
+   "thinking_tokens": 1139,
+   "retries": 0,
+   "latency_s": 4.47
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_611",
+   "input_tokens": 2782,
+   "output_tokens": 1625,
+   "thinking_tokens": 1139,
+   "retries": 0,
+   "latency_s": 4.83
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_612",
+   "input_tokens": 3699,
+   "output_tokens": 2353,
+   "thinking_tokens": 1493,
+   "retries": 0,
+   "latency_s": 6.26
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_613",
+   "input_tokens": 2173,
+   "output_tokens": 2173,
+   "thinking_tokens": 1503,
+   "retries": 1,
+   "latency_s": 8.33
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_614",
+   "input_tokens": 2808,
+   "output_tokens": 3904,
+   "thinking_tokens": 3369,
+   "retries": 0,
+   "latency_s": 12.75
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_617",
+   "input_tokens": 2100,
+   "output_tokens": 1681,
+   "thinking_tokens": 1269,
+   "retries": 0,
+   "latency_s": 10.12
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_618",
+   "input_tokens": 2614,
+   "output_tokens": 3281,
+   "thinking_tokens": 2725,
+   "retries": 0,
+   "latency_s": 11.0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_619",
+   "input_tokens": 1790,
+   "output_tokens": 1294,
+   "thinking_tokens": 718,
+   "retries": 0,
+   "latency_s": 4.15
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_620",
+   "input_tokens": 2256,
+   "output_tokens": 2899,
+   "thinking_tokens": 2206,
+   "retries": 0,
+   "latency_s": 9.95
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_621",
+   "input_tokens": 1802,
+   "output_tokens": 595,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.22
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_622",
+   "input_tokens": 2105,
+   "output_tokens": 2300,
+   "thinking_tokens": 1881,
+   "retries": 0,
+   "latency_s": 7.17
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_624",
+   "input_tokens": 2402,
+   "output_tokens": 2006,
+   "thinking_tokens": 1409,
+   "retries": 0,
+   "latency_s": 5.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_625",
+   "input_tokens": 2590,
+   "output_tokens": 2834,
+   "thinking_tokens": 2329,
+   "retries": 0,
+   "latency_s": 7.33
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_626",
+   "input_tokens": 2498,
+   "output_tokens": 2367,
+   "thinking_tokens": 1748,
+   "retries": 0,
+   "latency_s": 6.86
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_627",
+   "input_tokens": 3508,
+   "output_tokens": 2073,
+   "thinking_tokens": 1132,
+   "retries": 0,
+   "latency_s": 5.64
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_628",
+   "input_tokens": 2548,
+   "output_tokens": 2433,
+   "thinking_tokens": 1640,
+   "retries": 0,
+   "latency_s": 5.97
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_629",
+   "input_tokens": 2178,
+   "output_tokens": 2405,
+   "thinking_tokens": 1700,
+   "retries": 0,
+   "latency_s": 6.0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_631",
+   "input_tokens": 2579,
+   "output_tokens": 2174,
+   "thinking_tokens": 1348,
+   "retries": 0,
+   "latency_s": 5.81
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_632",
+   "input_tokens": 2251,
+   "output_tokens": 2203,
+   "thinking_tokens": 1366,
+   "retries": 0,
+   "latency_s": 5.97
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_634",
+   "input_tokens": 1764,
+   "output_tokens": 1883,
+   "thinking_tokens": 1283,
+   "retries": 0,
+   "latency_s": 5.08
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_635",
+   "input_tokens": 1816,
+   "output_tokens": 4062,
+   "thinking_tokens": 3515,
+   "retries": 0,
+   "latency_s": 11.1
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_638",
+   "input_tokens": 2553,
+   "output_tokens": 3065,
+   "thinking_tokens": 2257,
+   "retries": 0,
+   "latency_s": 7.61
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_639",
+   "input_tokens": 2547,
+   "output_tokens": 3145,
+   "thinking_tokens": 2411,
+   "retries": 0,
+   "latency_s": 8.43
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_640",
+   "input_tokens": 2196,
+   "output_tokens": 1901,
+   "thinking_tokens": 1251,
+   "retries": 0,
+   "latency_s": 5.0
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_641",
+   "input_tokens": 2206,
+   "output_tokens": 2494,
+   "thinking_tokens": 1837,
+   "retries": 0,
+   "latency_s": 6.56
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_642",
+   "input_tokens": 2381,
+   "output_tokens": 3175,
+   "thinking_tokens": 2461,
+   "retries": 0,
+   "latency_s": 8.27
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "plan",
+   "case_id": "case_643",
+   "input_tokens": 2407,
+   "output_tokens": 2619,
+   "thinking_tokens": 1753,
+   "retries": 0,
+   "latency_s": 7.75
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_87",
+   "input_tokens": 767,
+   "output_tokens": 327,
+   "thinking_tokens": 127,
+   "retries": 0,
+   "latency_s": 1.83
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_88",
+   "input_tokens": 1105,
+   "output_tokens": 327,
+   "thinking_tokens": 122,
+   "retries": 0,
+   "latency_s": 2.14
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_91",
+   "input_tokens": 1085,
+   "output_tokens": 339,
+   "thinking_tokens": 119,
+   "retries": 0,
+   "latency_s": 2.24
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_102",
+   "input_tokens": 949,
+   "output_tokens": 179,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.52
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_103",
+   "input_tokens": 915,
+   "output_tokens": 142,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.91
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_109",
+   "input_tokens": 795,
+   "output_tokens": 151,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.76
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_114",
+   "input_tokens": 889,
+   "output_tokens": 167,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.73
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_127",
+   "input_tokens": 1065,
+   "output_tokens": 206,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.77
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_129",
+   "input_tokens": 757,
+   "output_tokens": 214,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.83
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_138",
+   "input_tokens": 1173,
+   "output_tokens": 179,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.5
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_148",
+   "input_tokens": 895,
+   "output_tokens": 188,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.63
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_149",
+   "input_tokens": 986,
+   "output_tokens": 203,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.56
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_164",
+   "input_tokens": 912,
+   "output_tokens": 205,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.44
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_177",
+   "input_tokens": 936,
+   "output_tokens": 325,
+   "thinking_tokens": 119,
+   "retries": 0,
+   "latency_s": 1.73
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_188",
+   "input_tokens": 901,
+   "output_tokens": 299,
+   "thinking_tokens": 135,
+   "retries": 0,
+   "latency_s": 2.27
+  },
+  {
+   "model": "gemini-3.5-flash-lite",
+   "model_version": "gemini-3.5-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_225",
+   "input_tokens": 933,
+   "output_tokens": 203,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 1.35
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_233",
+   "input_tokens": 1165,
+   "output_tokens": 354,
+   "thinking_tokens": 129,
+   "retries": 0,
+   "latency_s": 2.03
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_236",
+   "input_tokens": 934,
+   "output_tokens": 329,
+   "thinking_tokens": 120,
+   "retries": 0,
+   "latency_s": 1.52
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_238",
+   "input_tokens": 913,
+   "output_tokens": 330,
+   "thinking_tokens": 112,
+   "retries": 0,
+   "latency_s": 4.39
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_275",
+   "input_tokens": 972,
+   "output_tokens": 319,
+   "thinking_tokens": 123,
+   "retries": 0,
+   "latency_s": 1.66
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_290",
+   "input_tokens": 906,
+   "output_tokens": 364,
+   "thinking_tokens": 114,
+   "retries": 0,
+   "latency_s": 1.8
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_293",
+   "input_tokens": 1435,
+   "output_tokens": 371,
+   "thinking_tokens": 123,
+   "retries": 0,
+   "latency_s": 2.03
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_311",
+   "input_tokens": 761,
+   "output_tokens": 291,
+   "thinking_tokens": 118,
+   "retries": 0,
+   "latency_s": 1.77
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_329",
+   "input_tokens": 863,
+   "output_tokens": 368,
+   "thinking_tokens": 177,
+   "retries": 0,
+   "latency_s": 4.68
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_352",
+   "input_tokens": 1182,
+   "output_tokens": 339,
+   "thinking_tokens": 134,
+   "retries": 0,
+   "latency_s": 2.4
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_367",
+   "input_tokens": 960,
+   "output_tokens": 360,
+   "thinking_tokens": 151,
+   "retries": 0,
+   "latency_s": 2.49
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_374",
+   "input_tokens": 1027,
+   "output_tokens": 339,
+   "thinking_tokens": 133,
+   "retries": 0,
+   "latency_s": 2.12
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_400",
+   "input_tokens": 994,
+   "output_tokens": 342,
+   "thinking_tokens": 164,
+   "retries": 0,
+   "latency_s": 1.7
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_418",
+   "input_tokens": 1009,
+   "output_tokens": 321,
+   "thinking_tokens": 118,
+   "retries": 0,
+   "latency_s": 2.07
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_421",
+   "input_tokens": 948,
+   "output_tokens": 344,
+   "thinking_tokens": 144,
+   "retries": 0,
+   "latency_s": 1.88
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_423",
+   "input_tokens": 896,
+   "output_tokens": 334,
+   "thinking_tokens": 109,
+   "retries": 0,
+   "latency_s": 2.19
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_430",
+   "input_tokens": 1097,
+   "output_tokens": 361,
+   "thinking_tokens": 150,
+   "retries": 0,
+   "latency_s": 2.18
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_442",
+   "input_tokens": 1366,
+   "output_tokens": 332,
+   "thinking_tokens": 128,
+   "retries": 0,
+   "latency_s": 2.19
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_459",
+   "input_tokens": 925,
+   "output_tokens": 356,
+   "thinking_tokens": 167,
+   "retries": 0,
+   "latency_s": 1.87
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_461",
+   "input_tokens": 1016,
+   "output_tokens": 316,
+   "thinking_tokens": 120,
+   "retries": 0,
+   "latency_s": 3.53
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_462",
+   "input_tokens": 930,
+   "output_tokens": 317,
+   "thinking_tokens": 112,
+   "retries": 0,
+   "latency_s": 1.97
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_473",
+   "input_tokens": 785,
+   "output_tokens": 340,
+   "thinking_tokens": 118,
+   "retries": 0,
+   "latency_s": 1.82
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_520",
+   "input_tokens": 1069,
+   "output_tokens": 337,
+   "thinking_tokens": 124,
+   "retries": 0,
+   "latency_s": 2.35
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_541",
+   "input_tokens": 938,
+   "output_tokens": 343,
+   "thinking_tokens": 152,
+   "retries": 0,
+   "latency_s": 1.97
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_545",
+   "input_tokens": 805,
+   "output_tokens": 378,
+   "thinking_tokens": 154,
+   "retries": 0,
+   "latency_s": 2.21
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_553",
+   "input_tokens": 931,
+   "output_tokens": 282,
+   "thinking_tokens": 115,
+   "retries": 0,
+   "latency_s": 3.46
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_559",
+   "input_tokens": 812,
+   "output_tokens": 329,
+   "thinking_tokens": 122,
+   "retries": 0,
+   "latency_s": 2.06
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_568",
+   "input_tokens": 957,
+   "output_tokens": 331,
+   "thinking_tokens": 121,
+   "retries": 0,
+   "latency_s": 2.03
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_598",
+   "input_tokens": 1281,
+   "output_tokens": 314,
+   "thinking_tokens": 109,
+   "retries": 0,
+   "latency_s": 2.21
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_625",
+   "input_tokens": 881,
+   "output_tokens": 327,
+   "thinking_tokens": 134,
+   "retries": 0,
+   "latency_s": 1.89
+  },
+  {
+   "model": "gemini-3.1-flash-lite",
+   "model_version": "gemini-3.1-flash-lite",
+   "kind": "rewrite",
+   "case_id": "case_643",
+   "input_tokens": 1074,
+   "output_tokens": 328,
+   "thinking_tokens": 111,
+   "retries": 0,
+   "latency_s": 1.81
+  }
  ],
- "calls": [],
- "multimodal_calls": [],
- "repairs": {}
+ "multimodal_calls": [
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_71",
+   "input_tokens": 10170,
+   "output_tokens": 285,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 5.3
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_78",
+   "input_tokens": 2476,
+   "output_tokens": 869,
+   "thinking_tokens": 565,
+   "retries": 0,
+   "latency_s": 6.93
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_86",
+   "input_tokens": 2192,
+   "output_tokens": 285,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.18
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_93",
+   "input_tokens": 2474,
+   "output_tokens": 803,
+   "thinking_tokens": 563,
+   "retries": 0,
+   "latency_s": 5.35
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_126",
+   "input_tokens": 2989,
+   "output_tokens": 364,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.83
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_127",
+   "input_tokens": 2485,
+   "output_tokens": 408,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 5.81
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_192",
+   "input_tokens": 10170,
+   "output_tokens": 339,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 5.51
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_216",
+   "input_tokens": 2961,
+   "output_tokens": 270,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.92
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_228",
+   "input_tokens": 2989,
+   "output_tokens": 298,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.01
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_241",
+   "input_tokens": 2466,
+   "output_tokens": 295,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.37
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_246",
+   "input_tokens": 5196,
+   "output_tokens": 302,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.53
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_249",
+   "input_tokens": 2154,
+   "output_tokens": 326,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.87
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_268",
+   "input_tokens": 2472,
+   "output_tokens": 302,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 4.17
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_305",
+   "input_tokens": 2501,
+   "output_tokens": 569,
+   "thinking_tokens": 296,
+   "retries": 0,
+   "latency_s": 5.14
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_376",
+   "input_tokens": 6889,
+   "output_tokens": 280,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 6.04
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_379",
+   "input_tokens": 5196,
+   "output_tokens": 272,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.17
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_388",
+   "input_tokens": 2554,
+   "output_tokens": 328,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.23
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_391",
+   "input_tokens": 2977,
+   "output_tokens": 282,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.55
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_394",
+   "input_tokens": 2134,
+   "output_tokens": 276,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.25
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_397",
+   "input_tokens": 2192,
+   "output_tokens": 264,
+   "thinking_tokens": 0,
+   "retries": 1,
+   "latency_s": 3.01
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_409",
+   "input_tokens": 2501,
+   "output_tokens": 333,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 3.21
+  },
+  {
+   "model": "gemini-3.5-flash",
+   "model_version": "gemini-3.6-flash",
+   "kind": "creative_multimodal",
+   "case_id": "case_435",
+   "input_tokens": 2977,
+   "output_tokens": 311,
+   "thinking_tokens": 0,
+   "retries": 1,
+   "latency_s": 3.51
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_454",
+   "input_tokens": 2474,
+   "output_tokens": 263,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.54
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_455",
+   "input_tokens": 2554,
+   "output_tokens": 292,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.72
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_456",
+   "input_tokens": 2983,
+   "output_tokens": 286,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 5.14
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_536",
+   "input_tokens": 6897,
+   "output_tokens": 256,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 7.06
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_579",
+   "input_tokens": 2466,
+   "output_tokens": 285,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.71
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_588",
+   "input_tokens": 2476,
+   "output_tokens": 260,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 2.56
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_612",
+   "input_tokens": 2485,
+   "output_tokens": 300,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 4.8
+  },
+  {
+   "model": "gemini-3-flash-preview",
+   "model_version": "gemini-3-flash-preview",
+   "kind": "creative_multimodal",
+   "case_id": "case_627",
+   "input_tokens": 2474,
+   "output_tokens": 295,
+   "thinking_tokens": 0,
+   "retries": 0,
+   "latency_s": 5.18
+  }
+ ],
+ "repairs": {
+  "case_37": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_41": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_43": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_47": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_48": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_49": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_54": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_60": [
+   {
+    "rule": "invented_source_id",
+    "id": " delivery_834"
+   }
+  ],
+  "case_62": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_65": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_68": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_71": [
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_201",
+    "frame_review": "ad_200"
+   }
+  ],
+  "case_78": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_82": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_86": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_87": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 10.851,
+    "model_lines": {}
+   }
+  ],
+  "case_88": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 29.901,
+    "model_lines": {}
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   },
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_89": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_90": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_91": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 31.541,
+    "model_lines": {}
+   }
+  ],
+  "case_100": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_102": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 16.651,
+    "optimal_value": 38.654,
+    "model_lines": {
+     "ad_13@scope_361": 56
+    }
+   }
+  ],
+  "case_103": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 8.213,
+    "optimal_value": 9.886,
+    "model_lines": {
+     "ad_55@scope_1115": 108
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   }
+  ],
+  "case_109": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 9.143,
+    "model_lines": {}
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_114": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 8.284,
+    "optimal_value": 29.453,
+    "model_lines": {
+     "ad_81@scope_372": 45
+    }
+   }
+  ],
+  "case_115": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_116": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_121": [
+   {
+    "rule": "invented_source_id",
+    "id": "test_request"
+   }
+  ],
+  "case_126": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_198",
+    "frame_review": "ad_199"
+   }
+  ],
+  "case_127": [
+   {
+    "rule": "not_fundable",
+    "line": "ad_197@scope_1122",
+    "why": "served creative fails the binding placement requirement (00:07.2–00:11.6 played: priced '$25/mo per line for 4 lines' card)"
+   },
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 4.594,
+    "model_lines": {}
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 6
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_197",
+    "frame_review": "ad_196"
+   },
+   {
+    "rule": "creative_rec_completed"
+   }
+  ],
+  "case_129": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 7.112,
+    "model_lines": {}
+   }
+  ],
+  "case_132": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_138": [
+   {
+    "rule": "duplicate_line",
+    "line": "ad_21@scope_295"
+   },
+   {
+    "rule": "binding_cap",
+    "line": "ad_21@scope_295",
+    "from": 76,
+    "to": 58
+   }
+  ],
+  "case_148": [
+   {
+    "rule": "not_fundable",
+    "line": "ad_46@scope_721",
+    "why": "ad limit ad-limit_181 sets $0"
+   }
+  ],
+  "case_149": [
+   {
+    "rule": "whole_dollars",
+    "line": "ad_131@scope_393"
+   },
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 1.547,
+    "optimal_value": 20.632,
+    "model_lines": {
+     "ad_131@scope_393": 9
+    }
+   }
+  ],
+  "case_150": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_151": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_153": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_164": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 1.932,
+    "optimal_value": 28.973,
+    "model_lines": {
+     "ad_01@scope_400": 8
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_168": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_170": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_172": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_177": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 18.897,
+    "optimal_value": 472.426,
+    "model_lines": {
+     "ad_50@scope_408": 5
+    }
+   }
+  ],
+  "case_179": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_182": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_188": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 27.995,
+    "optimal_value": 35.587,
+    "model_lines": {
+     "ad_34@scope_1156": 118
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   }
+  ],
+  "case_192": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "frame_review_reference"
+   }
+  ],
+  "case_195": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_197": [
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   }
+  ],
+  "case_205": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_216": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   },
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_194",
+    "frame_review": "ad_195"
+   }
+  ],
+  "case_221": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_224": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_225": [
+   {
+    "rule": "whole_dollars",
+    "line": "ad_71@scope_432"
+   },
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 1.03,
+    "optimal_value": 11.039,
+    "model_lines": {
+     "ad_71@scope_432": 7
+    }
+   }
+  ],
+  "case_226": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_233": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.839,
+    "optimal_value": 43.774,
+    "model_lines": {
+     "ad_28@scope_301": 3
+    }
+   }
+  ],
+  "case_236": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 16.389,
+    "optimal_value": 20.291,
+    "model_lines": {
+     "ad_13@scope_1179": 105
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   }
+  ],
+  "case_237": [
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   }
+  ],
+  "case_238": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 1.498,
+    "optimal_value": 21.643,
+    "model_lines": {
+     "ad_97@scope_444": 9
+    }
+   }
+  ],
+  "case_246": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "creative_rec_completed"
+   }
+  ],
+  "case_249": [
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_193",
+    "frame_review": "ad_192"
+   }
+  ],
+  "case_261": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_264": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_266": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_268": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_203",
+    "frame_review": "ad_202"
+   }
+  ],
+  "case_275": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 1.583,
+    "optimal_value": 20.583,
+    "model_lines": {
+     "ad_76@scope_257": 10
+    }
+   }
+  ],
+  "case_276": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_281": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_288": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_289": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_290": [
+   {
+    "rule": "not_fundable",
+    "line": "ad_127@scope_824",
+    "why": "ad limit ad-limit_253 sets $0"
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_293": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 19.143,
+    "optimal_value": 23.524,
+    "model_lines": {
+     "ad_13@scope_291": 42,
+     "ad_12@scope_292": 58
+    }
+   }
+  ],
+  "case_302": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_309": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_311": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 5.731,
+    "model_lines": {}
+   }
+  ],
+  "case_316": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_323": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_329": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 37.527,
+    "optimal_value": 53.61,
+    "model_lines": {
+     "ad_71@scope_494": 150
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   }
+  ],
+  "case_333": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_343": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_346": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_352": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 17.892,
+    "optimal_value": 36.226,
+    "model_lines": {
+     "ad_28@scope_299": 64
+    }
+   }
+  ],
+  "case_355": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   },
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_367": [
+   {
+    "rule": "not_fundable",
+    "line": "ad_13@scope_879",
+    "why": "ad limit ad-limit_301 sets $0"
+   }
+  ],
+  "case_370": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_374": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 29.08,
+    "model_lines": {}
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "test_request"
+   },
+   {
+    "rule": "pending_evidence_claim"
+   }
+  ],
+  "case_375": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_376": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_379": [
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   },
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_206",
+    "frame_review": "ad_207"
+   }
+  ],
+  "case_382": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   },
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_383": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_385": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_386": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_388": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_217",
+    "frame_review": "ad_216"
+   }
+  ],
+  "case_389": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_391": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_394": [
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_192",
+    "frame_review": "ad_193"
+   }
+  ],
+  "case_397": [
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_208",
+    "frame_review": "ad_209"
+   }
+  ],
+  "case_399": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_400": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 17.092,
+    "optimal_value": 20.511,
+    "model_lines": {
+     "ad_46@scope_902": 60,
+     "ad_47@scope_903": 60
+    }
+   }
+  ],
+  "case_402": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_408": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_409": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_412": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_414": [
+   {
+    "rule": "invented_source_id",
+    "id": "test_request"
+   }
+  ],
+  "case_416": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_417": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_418": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 21.047,
+    "optimal_value": 39.671,
+    "model_lines": {
+     "ad_72@scope_542": 78,
+     "ad_71@scope_543": 3
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_421": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 5.944,
+    "optimal_value": 26.005,
+    "model_lines": {
+     "ad_24@scope_546": 32
+    }
+   }
+  ],
+  "case_423": [
+   {
+    "rule": "not_fundable",
+    "line": "ad_63@scope_908",
+    "why": "ad limit ad-limit_335 sets $0"
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_426": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_430": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 14.986,
+    "optimal_value": 17.986,
+    "model_lines": {
+     "ad_67@scope_913": 72
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 6
+   }
+  ],
+  "case_435": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_440": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_442": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 19.143,
+    "optimal_value": 23.524,
+    "model_lines": {
+     "ad_13@scope_293": 42,
+     "ad_12@scope_294": 58
+    }
+   }
+  ],
+  "case_443": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_444": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_454": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "frame_review_reference"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_455": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_457": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_458": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_459": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 6.618,
+    "optimal_value": 20.8,
+    "model_lines": {
+     "ad_24@scope_1306": 35
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   },
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_461": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 26.825,
+    "optimal_value": 35.208,
+    "model_lines": {
+     "ad_98@scope_560": 130.0
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_462": [
+   {
+    "rule": "not_fundable",
+    "line": "ad_09@scope_938",
+    "why": "ad limit ad-limit_355 sets $0"
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_467": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_468": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_472": [
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   }
+  ],
+  "case_473": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 5.461,
+    "model_lines": {}
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_479": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_481": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_485": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_512": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_514": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_520": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 8.0,
+    "optimal_value": 13.0,
+    "model_lines": {
+     "ad_12@scope_596": 60
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   }
+  ],
+  "case_526": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_528": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_531": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_534": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_536": [
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_205",
+    "frame_review": "ad_204"
+   }
+  ],
+  "case_538": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_541": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 15.264,
+    "optimal_value": 19.843,
+    "model_lines": {
+     "ad_187@scope_250": 130
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   }
+  ],
+  "case_542": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_544": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_545": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 6.025,
+    "model_lines": {}
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_547": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_550": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_551": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_552": [
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   }
+  ],
+  "case_553": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 21.545,
+    "optimal_value": 28.278,
+    "model_lines": {
+     "ad_140@scope_615": 130
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_559": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 0.0,
+    "optimal_value": 120.131,
+    "model_lines": {}
+   }
+  ],
+  "case_561": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_568": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 6.406,
+    "optimal_value": 27.614,
+    "model_lines": {
+     "ad_09@scope_627": 29
+    }
+   }
+  ],
+  "case_571": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_574": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_579": [
+   {
+    "rule": "creative_verdict_disagreement",
+    "model": "ad_211",
+    "frame_review": "ad_210"
+   }
+  ],
+  "case_586": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   },
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_587": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_589": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_590": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_597": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_598": [
+   {
+    "rule": "secondary_limit_fail",
+    "line": "ad_34@scope_303"
+   },
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 5.6,
+    "optimal_value": 23.48,
+    "model_lines": {
+     "ad_33@scope_303": 28
+    }
+   }
+  ],
+  "case_600": [
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   }
+  ],
+  "case_608": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_611": [
+   {
+    "rule": "evidence_completed",
+    "added": 3
+   }
+  ],
+  "case_618": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_625": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 20.409,
+    "optimal_value": 24.714,
+    "model_lines": {
+     "ad_76@scope_1375": 128
+    }
+   },
+   {
+    "rule": "evidence_completed",
+    "added": 4
+   },
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_627": [
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   },
+   {
+    "rule": "invented_source_id",
+    "id": "multimodal_creative_review"
+   }
+  ],
+  "case_628": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_629": [
+   {
+    "rule": "evidence_completed",
+    "added": 1
+   }
+  ],
+  "case_631": [
+   {
+    "rule": "evidence_completed",
+    "added": 2
+   }
+  ],
+  "case_639": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_642": [
+   {
+    "rule": "requested_test_missing"
+   }
+  ],
+  "case_643": [
+   {
+    "rule": "objective_suboptimal",
+    "model_value": 3.354,
+    "optimal_value": 17.391,
+    "model_lines": {
+     "ad_107@scope_1464": 27
+    }
+   }
+  ]
+ }
 }

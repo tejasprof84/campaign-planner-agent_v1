@@ -1,0 +1,31 @@
+{
+ "requirement": "The placement requires safety artwork promoting IKEA's wall-anchoring kit with a clear safety headline and depicting proper anchoring practices rather than depicting an unanchored tipping furniture hazard.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_212",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A woman holding up a tipping white dresser with open drawers and items spilling off.",
+   "reason": "Depicts an unanchored tipping hazard and lacks the safety headline text overlay."
+  },
+  {
+   "ad_variant_id": "ad_213",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A woman holding a power drill standing in front of an upright dresser and a child playing safely on the floor, with the text overlay 'Anchoring furniture keeps homes safer'.",
+   "reason": "Meets the requirement by featuring the explicit safety headline overlay and depicting proper anchoring tools/safety practices in a secure home environment."
+  }
+ ],
+ "approved_ad_variant_id": "ad_213",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_305",
+  "input_tokens": 2501,
+  "output_tokens": 569,
+  "thinking_tokens": 296,
+  "retries": 0,
+  "latency_s": 5.14
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "requirement": "The played portion of the ad creative must contain audio or visual discussion of how agents can now use computers/models to work on tasks and return results.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_206",
+   "meets_requirement": true,
+   "timestamp": "00:00.0-00:02.9",
+   "what_is_visible": "A speaker on video states: 'So agents can now use a computer... what changes?'",
+   "reason": "The played video clip explicitly discusses agents using computers within the played window."
+  },
+  {
+   "ad_variant_id": "ad_207",
+   "meets_requirement": true,
+   "timestamp": "00:00.2-00:02.8",
+   "what_is_visible": "A speaker sitting in front of a laptop discussing having multiple agents run on a single prompt.",
+   "reason": "The played video clip explicitly discusses running multiple agents on a prompt within the played window."
+  }
+ ],
+ "approved_ad_variant_id": "ad_206",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_379",
+  "input_tokens": 5196,
+  "output_tokens": 272,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.17
+ }
+}

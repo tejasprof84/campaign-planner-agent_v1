@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad creative must feature Hershey's Creme Bar in the opening frames.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_208",
+   "meets_requirement": true,
+   "timestamp": "00:00.3-00:00.8",
+   "what_is_visible": "A blonde woman holding and biting into a Hershey's Creme Bar in the subway.",
+   "reason": "The Hershey's Creme Bar product is clearly featured in the opening played window."
+  },
+  {
+   "ad_variant_id": "ad_209",
+   "meets_requirement": true,
+   "timestamp": "00:00.3-00:01.3",
+   "what_is_visible": "A close-up shot of hands holding Hershey's Salted Caramel Creme and Affogato Creme Bar wrappers.",
+   "reason": "The Hershey's Creme Bar products are prominently displayed right at the start within the played window."
+  }
+ ],
+ "approved_ad_variant_id": "ad_208",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_397",
+  "input_tokens": 2192,
+  "output_tokens": 264,
+  "thinking_tokens": 0,
+  "retries": 1,
+  "latency_s": 3.01
+ }
+}

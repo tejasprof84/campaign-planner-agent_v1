@@ -1,0 +1,31 @@
+{
+ "requirement": "Show how JBL Soundgear Clips sit on the ear during an everyday workout in the played video clip.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_200",
+   "meets_requirement": false,
+   "timestamp": "00:01.0-00:03.5",
+   "what_is_visible": "A runner talking on the street while holding sunglasses/phone, with close-ups of her face/body, but the open-ear clip-on earbud detail sitting on the ear during the workout is not clearly displayed/demonstrated in focus within this opening clip.",
+   "reason": "The played window (00:00.4-00:04.4) only shows the initial talking head/running intro and does not clearly show how the JBL Soundgear Clips sit on the ear during a workout."
+  },
+  {
+   "ad_variant_id": "ad_201",
+   "meets_requirement": true,
+   "timestamp": "00:32.5-00:34.5",
+   "what_is_visible": "Clear profile view of the runner wearing the JBL Soundgear Clips on her ear while running outside.",
+   "reason": "This clip clearly demonstrates how the open-ear JBL Soundgear Clips fit comfortably on the ear during an active running workout."
+  }
+ ],
+ "approved_ad_variant_id": "ad_201",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_192",
+  "input_tokens": 10170,
+  "output_tokens": 339,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 5.51
+ }
+}

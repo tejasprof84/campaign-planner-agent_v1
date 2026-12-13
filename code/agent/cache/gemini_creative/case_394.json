@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad must encourage users to order ahead/pick up via the Starbucks app and direct them to download or install the app.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_192",
+   "meets_requirement": true,
+   "timestamp": "00:02.0-00:03.9",
+   "what_is_visible": "Text overlay 'Order ahead in the app' and pickup scheduling UI overlaid on pouring coffee, followed by 'Download the app and join'.",
+   "reason": "The played video clip clearly demonstrates ordering ahead and picking a pickup time in the app, ending with a clear call to download the app."
+  },
+  {
+   "ad_variant_id": "ad_193",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "Single frame showing a customer receiving a drink with text 'Coffee break?'.",
+   "reason": "The static image shows coffee break imagery but does not convey ordering ahead in the app or pickup scheduling."
+  }
+ ],
+ "approved_ad_variant_id": "ad_192",
+ "_meta": {
+  "model": "gemini-3.5-flash",
+  "model_version": "gemini-3.6-flash",
+  "kind": "creative_multimodal",
+  "case_id": "case_394",
+  "input_tokens": 2134,
+  "output_tokens": 276,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.25
+ }
+}

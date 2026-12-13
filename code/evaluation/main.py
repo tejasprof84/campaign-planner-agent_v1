@@ -218,6 +218,17 @@ def model_section(rows):
          "| repair rule | cases where it fired | share of model plans |", "|---|---|---|"]
     for r, n in sorted(by_rule.items(), key=lambda kv: -kv[1]):
         L.append(f"| {r}{' (hard)' if r in HARD else ''} | {n} | {100.0 * n / max(model_n, 1):.1f}% |")
+    rw = sum(1 for c in S["calls"] if c.get("kind") == "rewrite")
+    L += ["", f"- Rationales rewritten by a second model call after a booking repair: {rw}"]
+    cdir = os.path.join(ROOT, "code", "agent", "cache", "gemini_creative")
+    ref = json.load(open(os.path.join(ROOT, "code", "agent", "cache", "creative_reviews.json"), encoding="utf-8"))
+    got = {f[:-5]: json.load(open(os.path.join(cdir, f), encoding="utf-8")) for f in os.listdir(cdir)} if os.path.isdir(cdir) else {}
+    agree = [c for c, g in got.items() if c in ref and g.get("approved_ad_variant_id") == ref[c]["approved_ad"]]
+    dis = sorted(c for c in got if c in ref and c not in agree)
+    if got:
+        L += [f"- Multimodal creative review (Gemini on the real video/image bytes) vs the frame-by-frame reference review: "
+              f"agree on {len(agree)} of {len(got)} go-live cases; disagree on {', '.join(dis) or 'none'}. "
+              "The frame review (exact played window) stays the gate; disagreements are listed here for a human to check."]
     return L + [""]
 
 

@@ -1,0 +1,31 @@
+{
+ "requirement": "The creative must feature a still image of the Nike Air Monarch IV shoe to match the retailer inventory reservation for California.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_218",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A profile view of the Nike Air Monarch IV in an all-black colorway.",
+   "reason": "The image correctly displays the Nike Air Monarch IV as required by the placement brief. The copy and CTA are consistent with the campaign goals."
+  },
+  {
+   "ad_variant_id": "ad_219",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A profile view of the Nike Air Monarch IV in a white and navy blue colorway.",
+   "reason": "The image correctly displays the Nike Air Monarch IV as required by the placement brief. This variant provides a different colorway option for the same SKU."
+  }
+ ],
+ "approved_ad_variant_id": "ad_218",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_588",
+  "input_tokens": 2476,
+  "output_tokens": 260,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 2.56
+ }
+}

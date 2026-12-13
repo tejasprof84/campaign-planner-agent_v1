@@ -1,0 +1,31 @@
+{
+ "requirement": "The creative must promote IKEA's free wall-anchoring kit safety initiative by showing the necessity of anchoring furniture to prevent tip-over accidents.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_212",
+   "meets_requirement": true,
+   "timestamp": "still",
+   "what_is_visible": "A woman is shown holding back a white dresser that is tipping forward with all drawers open. The dresser is unstable and clearly requires anchoring.",
+   "reason": "This arm directly demonstrates the safety hazard (a tipping dresser) that the wall-anchoring kit is designed to prevent, making the offer for the free kit contextually relevant and urgent."
+  },
+  {
+   "ad_variant_id": "ad_213",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A woman stands with her arms crossed holding a power drill. A child plays with blocks on the floor in front of a closed, stable dresser. Text reads 'Anchoring furniture keeps homes safer'.",
+   "reason": "While the text mentions safety, the visual does not demonstrate the hazard or the specific need for the kit as effectively as the tipping dresser in the other variant. It shows the 'after' or 'prepared' state rather than the 'danger' state that necessitates the kit."
+  }
+ ],
+ "approved_ad_variant_id": "ad_212",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_409",
+  "input_tokens": 2501,
+  "output_tokens": 333,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 3.21
+ }
+}

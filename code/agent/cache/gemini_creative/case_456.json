@@ -1,0 +1,31 @@
+{
+ "requirement": "The ad must show the Galaxy Z Fold8 device and mention its compatibility with AirDrop via Quick Share.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_194",
+   "meets_requirement": true,
+   "timestamp": "00:10.1",
+   "what_is_visible": "The Galaxy Z Fold8 Ultra and Fold8 are shown on screen with the text 'The all-new Galaxy Z Fold8 Ultra | Fold8 with Quick Share'.",
+   "reason": "This arm shows the device and mentions Quick Share, which is the feature that enables AirDrop compatibility as explained in the full video."
+  },
+  {
+   "ad_variant_id": "ad_195",
+   "meets_requirement": false,
+   "timestamp": "00:04.5",
+   "what_is_visible": "A man is talking about wanting to be free to AirDrop his friends and share photos.",
+   "reason": "While the man mentions AirDrop, the Galaxy Z Fold8 device is not shown and the Quick Share compatibility is not mentioned within the played window."
+  }
+ ],
+ "approved_ad_variant_id": "ad_194",
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_456",
+  "input_tokens": 2983,
+  "output_tokens": 286,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 5.14
+ }
+}

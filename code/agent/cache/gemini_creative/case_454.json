@@ -1,0 +1,31 @@
+{
+ "requirement": "The placement requires one existing iPhone render to be visible in the creative.",
+ "arms": [
+  {
+   "ad_variant_id": "ad_214",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A black smartphone render with a horizontal camera island containing three lenses and a flash, and a front display with a pill-shaped cutout.",
+   "reason": "The device shown is not an existing iPhone model. The camera layout and the specific design of the rear island do not match any released Apple hardware."
+  },
+  {
+   "ad_variant_id": "ad_215",
+   "meets_requirement": false,
+   "timestamp": "still",
+   "what_is_visible": "A white/silver smartphone render with a horizontal camera island containing three lenses and a flash, and a front display with a pill-shaped cutout.",
+   "reason": "The device shown is not an existing iPhone model. The camera module configuration is fictional and does not correspond to active inventory."
+  }
+ ],
+ "approved_ad_variant_id": null,
+ "_meta": {
+  "model": "gemini-3-flash-preview",
+  "model_version": "gemini-3-flash-preview",
+  "kind": "creative_multimodal",
+  "case_id": "case_454",
+  "input_tokens": 2474,
+  "output_tokens": 263,
+  "thinking_tokens": 0,
+  "retries": 0,
+  "latency_s": 2.54
+ }
+}
